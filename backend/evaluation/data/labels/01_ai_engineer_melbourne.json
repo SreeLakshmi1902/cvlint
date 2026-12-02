@@ -1,0 +1,21 @@
+{
+  "id": "01_synthetic_ai_engineer",
+  "job_title": "AI Engineer",
+  "source": "synthetic (written for testing)",
+  "job_file": "01_synthetic_ai_engineer.txt",
+  "resume_file": "Resume-Deloitte.pdf",
+  "requirements": [
+    {"name": "Python", "importance": "must_have", "min_years": 2, "verdict": "partial",
+     "evidence": ["experience_1"], "note": "About 6 months of professional Python (MAVERIC); SecureKloud work was Java/Node."},
+    {"name": "RAG", "importance": "must_have", "verdict": "missing"},
+    {"name": "Vector databases", "aliases": ["vector database"], "importance": "must_have", "verdict": "missing"},
+    {"name": "AWS", "aliases": ["Azure", "GCP", "cloud"], "importance": "must_have", "verdict": "missing"},
+    {"name": "Communication", "aliases": ["communication skills", "strong communication skills"], "importance": "must_have",
+     "verdict": "met", "evidence": ["experience_4", "experience_5", "experience_3"]},
+    {"name": "Docker", "importance": "nice_to_have", "verdict": "met", "evidence": ["experience_1"]},
+    {"name": "Kubernetes", "importance": "nice_to_have", "verdict": "missing"},
+    {"name": "Computer Science degree", "aliases": ["Computer Science", "degree in Computer Science or a related field"],
+     "importance": "nice_to_have", "verdict": "met",
+     "evidence": ["education_1", "education_2", "education_3"], "note": "Master of AI; Integrated MSc Software Systems."}
+  ]
+}

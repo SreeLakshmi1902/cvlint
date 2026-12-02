@@ -1,0 +1,10 @@
+AI Engineer - Melbourne
+We are looking for an AI Engineer to build LLM-powered product features.
+Requirements:
+- 2+ years of professional experience with Python
+- Experience building RAG pipelines and working with vector databases
+- Hands-on experience with AWS, Azure or GCP
+- Strong communication skills
+Nice to have:
+- Experience with Docker and Kubernetes
+- A degree in Computer Science or a related field

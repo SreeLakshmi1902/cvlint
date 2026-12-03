@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "labelled": 24,
+    "extracted": 24,
+    "paired": 24,
+    "verdict_correct": 23,
+    "evidence_checked": 12,
+    "evidence_correct": 12,
+    "unsafe_recommendations_removed": 0,
+    "recall": 1.0,
+    "precision": 1.0,
+    "verdict_accuracy": 0.958,
+    "evidence_accuracy": 1.0,
+    "macro_recall": 1.0,
+    "macro_precision": 1.0,
+    "macro_verdict_accuracy": 0.958
+  },
+  "jobs": [
+    {
+      "job": "01_synthetic_ai_engineer",
+      "labelled": 8,
+      "extracted": 8,
+      "paired": 8,
+      "verdict_correct": 7,
+      "evidence_checked": 4,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [],
+      "verdict_errors": [
+        {
+          "requirement": "Python",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 13.32,
+      "run": 1
+    },
+    {
+      "job": "01_synthetic_ai_engineer",
+      "labelled": 8,
+      "extracted": 8,
+      "paired": 8,
+      "verdict_correct": 8,
+      "evidence_checked": 4,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [],
+      "verdict_errors": [],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 4.66,
+      "run": 2
+    },
+    {
+      "job": "01_synthetic_ai_engineer",
+      "labelled": 8,
+      "extracted": 8,
+      "paired": 8,
+      "verdict_correct": 8,
+      "evidence_checked": 4,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [],
+      "verdict_errors": [],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 4.45,
+      "run": 3
+    }
+  ],
+  "failures": []
+}

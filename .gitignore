@@ -6,5 +6,8 @@ __pycache__/
 backend/tests/fixtures/resume-base.docx
 backend/tests/fixtures/resume-base.pdf
 
+# Draft labels
+backend/evaluation/data/labels/drafts/
+
 # Temporary check scripts
 backend/check_step*.py

@@ -1,0 +1,20 @@
+{
+  "id": "02_umbrella_club_agentic_engineer",
+  "job_title": "Agentic Engineer",
+  "source": "LinkedIn, Umbrella Club (recruiter for a Microsoft partner) Nov 2026; drafted by cvlint, corrected by hand",
+  "job_file": "02_umbrella_club_agentic_engineer.txt",
+  "resume_file": "Resume-Deloitte.pdf",
+"requirements": [
+  {"name": "C#", "importance": "must_have", "verdict": "missing", "note": "Substantial commercial C# required; none on resume"},
+  {"name": ".NET", "importance": "must_have", "verdict": "missing"},
+  {"name": "APIs", "aliases": ["enterprise applications and APIs", "API development"], "importance": "must_have", "verdict": "partial", "evidence": ["experience_7","skills_4"], "note": "REST APIs in Java/Spring/Node.js, not C#/ .NET."},
+  {"name": "Azure", "aliases": ["Microsoft Azure"],"importance": "must_have", "verdict": "missing"},
+  {"name": "GitHub", "importance": "must_have", "verdict": "partial", "evidence": ["skills_6", "experience_9"], "note": "Git shown; GitHub itself not named (only GitHub Copilot)."},
+  {"name": "GitHub Copilot", "importance": "must_have", "verdict": "met", "evidence": ["experience_2", "skills_7"]},
+  {"name": "AI Agents", "aliases": ["agents", "agentic workflows", "building AI agents"], "importance": "must_have", "verdict": "missing", "note" : "Multi-Agent Systems coursework is not building LLM agents."},
+  {"name": "Agent tool use", "aliases": ["understanding of how agents use tools", "tool calling", "context management"], "importance": "must_have", "verdict": "missing"}, 
+  {"name": "Testing, security, maintainability and production support", "aliases": ["engineering judgement","testing","security", "maintainability"], "importance": "must_have", "verdict": "partial", "evidence": ["experience_3","experience_9", "experience_13"], "note":"Testing and code quality shown; no evidence of security or production support."},
+  {"name": "Curiosity, communication and collaboration", "aliases":["communication", "clear communication", "curiosity", "collaboration"], "importance": "must_have", "verdict": "partial", "evidence": ["experience_4","experience_5", "experience_10"], "note":"Communication and teamwork shown; curiosity not evidenced."},
+{"name": "Microsoft Foundry", "aliases":["Azure OpenAI", "MCP", "RAG", "agent frameworks"],"importance": "nice_to_have", "verdict": "missing", "note": "Any one of these would satisfy it ('or')."}
+]
+}

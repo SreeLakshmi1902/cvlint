@@ -37,3 +37,19 @@ We're looking for:
 * Sound engineering judgement around testing, security, maintainability and production support.
 * Curiosity, clear communication and a willingness to work through new problems with others.
 * Experience with Microsoft Foundry, Azure OpenAI, MCP, RAG or agent frameworks would be valuable.
+
+## Labelling notes (6-7 Dec)
+
+- Label: 11 requirements (own list first, then compared with the cvlint draft).
+- Draft extracted 22 requirements (a 25 Nov run gave 8): extraction swings
+  between over- and under-splitting on the same job.
+- Draft split the "or" list (Foundry, Azure OpenAI, MCP, RAG, agent frameworks)
+  into 5 rows, and testing/security/maintainability/production support into 4.
+- Draft took "testing" from the responsibilities ("testing agent behaviour").
+- Verdict disagreements:
+  - GitHub: draft met, label partial (resume names GitHub Copilot, not GitHub).
+  - APIs: draft missing, label partial (REST APIs shown in Java/Node, not C#/.NET).
+  - Testing: draft missing, label partial (experience_3, experience_13).
+- Hallucinated reason: "curiosity: met, summary states curiosity". The summary
+  does not. The citation guardrail accepts it because summary_1 exists;
+  it checks provenance, not support.

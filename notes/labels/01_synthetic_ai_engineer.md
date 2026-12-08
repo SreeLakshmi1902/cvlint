@@ -27,3 +27,14 @@ Nice to have:
 | Docker                        | nice to have | met     | containerised Python ML code as Docker images (MAVERIC)                                         |
 | Kubernetes                    | nice to have | missing | none                                                                                            |
 | CS or related degree          | nice to have | met     | Master of AI; Integrated MSc Software Systems                                                   |
+
+
+## Evaluation notes (3 Dec)
+
+- Label converted from the original hand-written table (no model draft).
+- First automated evaluation, 3 runs: recall 1.0, precision 1.0,
+  verdict accuracy 0.958 (23/24), evidence accuracy 1.0.
+- Only error: Python judged "met" instead of "partial" in 1 of 3 runs.
+  Python's verdict is unstable (about 1 run in 3).
+- Caveat: prompts were tuned on this job, so it belongs to the development set;
+  its numbers are optimistic.

@@ -1,0 +1,33 @@
+{
+  "id": "03_iag_agentic_software_engineer",
+  "job_title": "Agentic Software Engineer",
+  "source": "LinkedIn, IAG, Nov 2026; drafted by cvlint, corrected by hand",
+  "job_file": "03_iag_agentic_software_engineer.txt",
+  "resume_file": "Resume-Deloitte.pdf",
+  "requirements": [
+    {"name": "Building software, automation or data solutions",
+     "aliases": ["collaborative engineering environments", "software development", "automation", "data solutions"],
+     "importance": "must_have", "verdict": "met", "evidence": ["experience_7", "experience_10", "experience_11"],
+     "note": "Software in Agile teams shown; 'or' means software alone satisfies it."},
+    {"name": "AI powered development tools",
+     "aliases": ["AI enabled development tools", "AI coding assistants", "enthusiasm to deepen your capability"],
+     "importance": "must_have", "verdict": "met", "evidence": ["experience_2", "skills_7"]},
+    {"name": "Testing, code quality, version control and modern delivery practices",
+     "aliases": ["testing", "code quality", "version control", "modern delivery practices"],
+     "importance": "must_have", "verdict": "met",
+     "evidence": ["experience_3", "experience_9", "experience_10", "experience_13", "skills_6"],
+     "note": "Testing, code reviews, Git, Jenkins CI/CD and Agile shown."},
+    {"name": "Turning requirements into maintainable solutions",
+     "aliases": ["practical, maintainable and well structured solutions", "requirements into solutions"],
+     "importance": "must_have", "verdict": "met", "evidence": ["experience_2", "experience_8"],
+     "note": "experience_2: translating technical requirements into a practical platform."},
+    {"name": "Continuous learning", "aliases": ["curiosity", "curiosity about emerging engineering technologies", "continuous learning mindset"],
+     "importance": "must_have", "verdict": "partial", "evidence": ["certifications_1"],
+     "note": "ML Specialization after the Master's; curiosity itself not shown."},
+    {"name": "Communication and collaboration",
+     "aliases": ["communication", "clear communication", "collaboration", "work effectively across diverse teams"],
+     "importance": "must_have", "verdict": "met", "evidence": ["experience_4", "experience_5", "experience_10"]},
+    {"name": "Sound judgement", "aliases": ["judgement"], "importance": "must_have", "verdict": "missing",
+     "note": "Balancing speed, quality and reliability is not evidenced on the resume."}
+  ]
+}

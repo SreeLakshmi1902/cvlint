@@ -1,4 +1,3 @@
-
 About the job
 
 Kogan.com is a pioneer of Australian eCommerce. Our vision is to leverage and build technology to deliver personalised, innovating and fast customer experiences and whilst doing so being pragmatic with our solutions, scalable with our architecture, strong with our quality and not being afraid to fail quickly.
@@ -23,3 +22,17 @@ What you'll need:
 * Problem Solver & Analytical Thinker: You look at a repetitive problem and think, "How can I write a script or build an automation so I never have to do this manually again?"
 * Keep it Real Communication: Excellent verbal and written communication. You can explain a technical solution to a non-technical person without using confusing jargon.
 * Education: Currently studying or recently graduated with a degree/diploma in Information Technology, Computer Science, Data Analytics, or a related field.
+
+## Labelling notes (8 Dec)
+
+- Label: 6 requirements from "What you'll need".
+- Draft extracted 21: split the tools "or" list into 4 rows (3 missing, OpenAI
+  APIs partial) and the degree "or" list into 3 (2 missing); took 8 rows from
+  "What you'll do"; split problem solving / analytical thinking; missed the
+  Go-To Tech Person requirement.
+- Splitting "or" lists turns one met requirement into several missing ones.
+  Seen in jobs 02, 04 and 05: the most consistent extraction failure.
+- Verdict contradicts reason again: "OpenAI APIs: partial - usage listed in
+  skills_1 and integrated in projects_2" (also seen in job 03).
+- Weak citations: problem solving cites skill lists; communication cites a
+  front-end bullet (experience_8).

@@ -29,3 +29,21 @@ HOW YOU WORK
 * You pick up new tools fast, and you improve processes rather than just following them.
 * You ask questions until a problem is clear.
 * You own your mistakes and say "I don't know" when you don't.
+
+## Labelling notes (8 Dec)
+
+- Label: 8 requirements from "Your Toolkit"; "How You Work" (culture) not labelled.
+- Labelling rule set here: study does not count as years of experience
+  (Python partial: ~6 months engineering at MAVERIC).
+- Draft extracted 17: split "at least two of" into 4 rows; split the cloud
+  "or" into 3; took LLM-as-judge, tracing, AI tools, nutrition data from
+  "What You'll Do"; missed system design. Job title extracted as "Motivated Engineer".
+- Cloud marked nice-to-have ("preferred" misread) -importance isn't scored by
+  any metric yet; consider an importance-accuracy metric.
+- HARMFUL hallucinations (citations exist, so the guardrail accepts them):
+  - "Australian experience: met - three Australian roles total 18 months".
+    Counted three bullets of one ~6-month role as three roles. A real blocker
+    reported as met.
+  - "Nutrition data: met - summary states nutrition data". It doesn't.
+- Implication: the citation guardrail checks provenance, not support. A
+  "does the cited bullet support the claim?" check is a strong Phase 3 candidate.

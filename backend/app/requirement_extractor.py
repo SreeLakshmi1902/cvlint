@@ -1,3 +1,5 @@
+import re
+
 from app.llm_client import generate_structured
 from app.schemas import JobRequirements
 
@@ -42,3 +44,24 @@ def verify_quotes(job: JobRequirements, job_description: str) -> list[dict]:
         {**requirement.model_dump(), "quote_verified": normalize_text(requirement.source_quote) in jd}
         for requirement in job.requirements
     ]
+    
+OR_WORD = re.compile(r"\bor\b")
+IMPORTANCE_RANK = {"nice_to_have": 0, "must_have": 1}
+
+def merge_or_alternatives(requirements: list[dict]) -> list[dict]:
+    merged, position_by_quote = [], {}
+    for requirement in requirements:
+        quote = normalize_text(requirement["source_quote"])
+        mergeable = requirement.get("quote_verified") and OR_WORD.search(quote)
+        if mergeable and quote in position_by_quote:
+            target = merged[position_by_quote[quote]]
+            new_names = [requirement["name"], *requirement.get("alternatives", [])]
+            target["alternatives"] = list(dict.fromkeys(
+                [*target["alternatives"], *(n for n in new_names if n != target["name"])]))
+            if IMPORTANCE_RANK[requirement["importance"]] > IMPORTANCE_RANK[target["importance"]]:
+                target["importance"] = requirement["importance"]
+            continue
+        if mergeable:
+            position_by_quote[quote] = len(merged)
+        merged.append({**requirement, "alternatives": list(requirement.get("alternatives", []))})
+    return merged

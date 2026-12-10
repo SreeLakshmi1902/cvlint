@@ -25,15 +25,17 @@ Rules:
 - If a requirement accepts "a related field", a degree in a closely related field (for example software engineering, artificial intelligence or IT for computer science) counts as met.
 - The summary is the candidate's own claim; prefer experience, project and education bullets.
 - "Professional" or "commercial" experience counts only work roles, not education or personal projects.
+- A requirement listing alternatives joined by "or" is met if the bullets show any one of them.
 """
 
 def build_requirement_lines(requirements: list[dict]) -> str:
     lines = []
     for number, r in enumerate(requirements, start=1):
+        name = " or ".join([r["name"], *r.get("alternatives", [])])
         importance = r["importance"].replace("_", " ")
         years = f", at least {r['min_years']:g} years" if r.get("min_years") else ""
         candidates = ", ".join(r["candidate_ids"])
-        lines.append(f'- req_{number}: {r["name"]} ({importance}{years}): "{r["source_quote"]}" | candidates: {candidates}')
+        lines.append(f'- req_{number}: {name} ({importance}{years}): "{r["source_quote"]}" | candidates: {candidates}')
     return "\n".join(lines)
 
 def build_verdict_prompt(requirements: list[dict], evidence_chunks: list[dict]) -> str:

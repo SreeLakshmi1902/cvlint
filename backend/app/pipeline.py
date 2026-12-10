@@ -3,7 +3,7 @@ from app.critique_agent import generate_critique
 from app.evidence import collect_evidence, retrieve_evidence
 from app.guardrails import apply_verdict_guardrails
 from app.parser import build_sections, extract_skill_list
-from app.requirement_extractor import extract_requirements, verify_quotes
+from app.requirement_extractor import extract_requirements, verify_quotes, merge_or_alternatives
 from app.scoring import verdict_score
 from app.skill_matcher import match_requirements
 from app.verdict_agent import generate_verdicts
@@ -29,7 +29,7 @@ def analyze(lines: list[dict], job_desc: str, timer: StepTimer | None = None) ->
     with timer.step("extract_requirements"):
         job = extract_requirements(job_desc)
     with timer.step("verify_quotes"):
-        requirements = verify_quotes(job, job_desc)
+        requirements = merge_or_alternatives(verify_quotes(job, job_desc))
     with timer.step("match_requirements"):
         match_result = match_requirements(requirements, resume_skills, resume_text)
     with timer.step("retrieve_evidence"):

@@ -1,0 +1,552 @@
+{
+  "summary": {
+    "labelled": 120,
+    "extracted": 223,
+    "paired": 98,
+    "verdict_correct": 73,
+    "evidence_checked": 50,
+    "evidence_correct": 35,
+    "unsafe_recommendations_removed": 1,
+    "recall": 0.817,
+    "precision": 0.439,
+    "verdict_accuracy": 0.745,
+    "evidence_accuracy": 0.7,
+    "macro_recall": 0.79,
+    "macro_precision": 0.525,
+    "macro_verdict_accuracy": 0.711
+  },
+  "jobs": [
+    {
+      "job": "01_synthetic_ai_engineer",
+      "labelled": 8,
+      "extracted": 8,
+      "paired": 8,
+      "verdict_correct": 7,
+      "evidence_checked": 4,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [],
+      "verdict_errors": [
+        {
+          "requirement": "Python",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 18.96,
+      "run": 1
+    },
+    {
+      "job": "01_synthetic_ai_engineer",
+      "labelled": 8,
+      "extracted": 8,
+      "paired": 8,
+      "verdict_correct": 7,
+      "evidence_checked": 4,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [],
+      "verdict_errors": [
+        {
+          "requirement": "Python",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 4.83,
+      "run": 2
+    },
+    {
+      "job": "01_synthetic_ai_engineer",
+      "labelled": 8,
+      "extracted": 8,
+      "paired": 8,
+      "verdict_correct": 8,
+      "evidence_checked": 4,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [],
+      "verdict_errors": [],
+      "unsafe_recommendations_removed": 1,
+      "seconds": 5.0,
+      "run": 3
+    },
+    {
+      "job": "02_umbrella_club_agentic_engineer",
+      "labelled": 11,
+      "extracted": 23,
+      "paired": 11,
+      "verdict_correct": 7,
+      "evidence_checked": 3,
+      "evidence_correct": 1,
+      "missed": [],
+      "extra": [
+        "agentic workflows",
+        "context management",
+        "integration",
+        "security",
+        "maintainability",
+        "production support",
+        "Azure OpenAI",
+        "MCP",
+        "RAG",
+        "agent frameworks",
+        "curiosity",
+        "willingness to work through new problems"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "APIs",
+          "expected": "partial",
+          "got": "missing"
+        },
+        {
+          "requirement": "GitHub",
+          "expected": "partial",
+          "got": "met"
+        },
+        {
+          "requirement": "Testing, security, maintainability and production support",
+          "expected": "partial",
+          "got": "missing"
+        },
+        {
+          "requirement": "Curiosity, communication and collaboration",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 8.43,
+      "run": 1
+    },
+    {
+      "job": "02_umbrella_club_agentic_engineer",
+      "labelled": 11,
+      "extracted": 23,
+      "paired": 11,
+      "verdict_correct": 8,
+      "evidence_checked": 5,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [
+        "agentic workflows",
+        "context management",
+        "integration",
+        "security",
+        "maintainability",
+        "production support",
+        "Azure OpenAI",
+        "MCP",
+        "RAG",
+        "agent frameworks",
+        "curiosity",
+        "willingness to work through new problems"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "GitHub",
+          "expected": "partial",
+          "got": "met"
+        },
+        {
+          "requirement": "Testing, security, maintainability and production support",
+          "expected": "partial",
+          "got": "met"
+        },
+        {
+          "requirement": "Curiosity, communication and collaboration",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 8.39,
+      "run": 2
+    },
+    {
+      "job": "02_umbrella_club_agentic_engineer",
+      "labelled": 11,
+      "extracted": 23,
+      "paired": 11,
+      "verdict_correct": 8,
+      "evidence_checked": 5,
+      "evidence_correct": 4,
+      "missed": [],
+      "extra": [
+        "agentic workflows",
+        "context management",
+        "integration",
+        "security",
+        "maintainability",
+        "production support",
+        "Azure OpenAI",
+        "MCP",
+        "RAG",
+        "agent frameworks",
+        "curiosity",
+        "willingness to work through new problems"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "GitHub",
+          "expected": "partial",
+          "got": "met"
+        },
+        {
+          "requirement": "Testing, security, maintainability and production support",
+          "expected": "partial",
+          "got": "met"
+        },
+        {
+          "requirement": "Curiosity, communication and collaboration",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 8.29,
+      "run": 3
+    },
+    {
+      "job": "03_iag_agentic_software_engineer",
+      "labelled": 7,
+      "extracted": 4,
+      "paired": 2,
+      "verdict_correct": 1,
+      "evidence_checked": 1,
+      "evidence_correct": 0,
+      "missed": [
+        "Building software, automation or data solutions",
+        "Testing, code quality, version control and modern delivery practices",
+        "Turning requirements into maintainable solutions",
+        "Continuous learning",
+        "Sound judgement"
+      ],
+      "extra": [
+        "software agents",
+        "automated testing"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "AI powered development tools",
+          "expected": "met",
+          "got": "missing"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 5.78,
+      "run": 1
+    },
+    {
+      "job": "03_iag_agentic_software_engineer",
+      "labelled": 7,
+      "extracted": 11,
+      "paired": 3,
+      "verdict_correct": 2,
+      "evidence_checked": 2,
+      "evidence_correct": 0,
+      "missed": [
+        "Testing, code quality, version control and modern delivery practices",
+        "Turning requirements into maintainable solutions",
+        "Continuous learning",
+        "Sound judgement"
+      ],
+      "extra": [
+        "software agents",
+        "AI enabled development tools",
+        "automated testing",
+        "validation",
+        "review practices",
+        "workflows",
+        "templates",
+        "agent instructions"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "AI powered development tools",
+          "expected": "met",
+          "got": "missing"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 9.21,
+      "run": 2
+    },
+    {
+      "job": "03_iag_agentic_software_engineer",
+      "labelled": 7,
+      "extracted": 5,
+      "paired": 3,
+      "verdict_correct": 1,
+      "evidence_checked": 1,
+      "evidence_correct": 0,
+      "missed": [
+        "Testing, code quality, version control and modern delivery practices",
+        "Turning requirements into maintainable solutions",
+        "Continuous learning",
+        "Sound judgement"
+      ],
+      "extra": [
+        "software agents",
+        "automated testing"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "Building software, automation or data solutions",
+          "expected": "met",
+          "got": "missing"
+        },
+        {
+          "requirement": "AI powered development tools",
+          "expected": "met",
+          "got": "missing"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 6.51,
+      "run": 3
+    },
+    {
+      "job": "04_fatsecret_ai_engineer",
+      "labelled": 8,
+      "extracted": 12,
+      "paired": 6,
+      "verdict_correct": 6,
+      "evidence_checked": 3,
+      "evidence_correct": 3,
+      "missed": [
+        "Professional AI experience in Australia",
+        "Maintainable, scalable system design"
+      ],
+      "extra": [
+        "Guardrails",
+        "Evaluation",
+        "Security",
+        "Observability",
+        "LLM",
+        "Tracing"
+      ],
+      "verdict_errors": [],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 8.89,
+      "run": 1
+    },
+    {
+      "job": "04_fatsecret_ai_engineer",
+      "labelled": 8,
+      "extracted": 11,
+      "paired": 6,
+      "verdict_correct": 4,
+      "evidence_checked": 2,
+      "evidence_correct": 2,
+      "missed": [
+        "Professional AI experience in Australia",
+        "Maintainable, scalable system design"
+      ],
+      "extra": [
+        "Azure",
+        "GCP",
+        "AI agents",
+        "Evaluation",
+        "Observability"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "Agents, guardrails, evaluation or observability (at least two)",
+          "expected": "partial",
+          "got": "missing"
+        },
+        {
+          "requirement": "Python",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 6.06,
+      "run": 2
+    },
+    {
+      "job": "04_fatsecret_ai_engineer",
+      "labelled": 8,
+      "extracted": 17,
+      "paired": 7,
+      "verdict_correct": 5,
+      "evidence_checked": 4,
+      "evidence_correct": 3,
+      "missed": [
+        "Maintainable, scalable system design"
+      ],
+      "extra": [
+        "Azure",
+        "GCP",
+        "AI agents",
+        "Evaluation",
+        "Observability",
+        "LLM",
+        "LLM-as-judge",
+        "Tracing",
+        "AI tools",
+        "Nutrition"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "Professional AI experience in Australia",
+          "expected": "partial",
+          "got": "met"
+        },
+        {
+          "requirement": "Python",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 9.3,
+      "run": 3
+    },
+    {
+      "job": "05_kogan_ai_intern",
+      "labelled": 6,
+      "extracted": 29,
+      "paired": 5,
+      "verdict_correct": 3,
+      "evidence_checked": 4,
+      "evidence_correct": 1,
+      "missed": [
+        "Hands-on tech interest"
+      ],
+      "extra": [
+        "AI agents",
+        "Make.com",
+        "Power Automate",
+        "OpenAI APIs",
+        "Prompt engineering",
+        "AI documentation",
+        "AI integration",
+        "AI-powered chatbots",
+        "AI-powered tools",
+        "AI-powered automations",
+        "AI development",
+        "AI experimentation",
+        "AI security",
+        "Data privacy",
+        "Cybersecurity",
+        "Responsible AI",
+        "Testing",
+        "Troubleshooting",
+        "Python",
+        "Problem solving",
+        "Analytical thinking",
+        "Computer Science",
+        "Data Analytics",
+        "Related field"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "Zapier",
+          "expected": "met",
+          "got": "missing"
+        },
+        {
+          "requirement": "Problem solving and analytical thinking",
+          "expected": "partial",
+          "got": "met"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 13.07,
+      "run": 1
+    },
+    {
+      "job": "05_kogan_ai_intern",
+      "labelled": 6,
+      "extracted": 22,
+      "paired": 5,
+      "verdict_correct": 3,
+      "evidence_checked": 4,
+      "evidence_correct": 3,
+      "missed": [
+        "Hands-on tech interest"
+      ],
+      "extra": [
+        "AI agents",
+        "AI-powered tools",
+        "Prompt engineering",
+        "Zapier",
+        "Make.com",
+        "Power Automate",
+        "APIs",
+        "Security",
+        "Data privacy",
+        "Cybersecurity",
+        "Responsible AI",
+        "Testing",
+        "Troubleshooting",
+        "Networking",
+        "Problem Solving",
+        "Computer Science",
+        "Data Analytics"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "Zapier",
+          "expected": "met",
+          "got": "partial"
+        },
+        {
+          "requirement": "Problem solving and analytical thinking",
+          "expected": "partial",
+          "got": "missing"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 11.54,
+      "run": 2
+    },
+    {
+      "job": "05_kogan_ai_intern",
+      "labelled": 6,
+      "extracted": 19,
+      "paired": 4,
+      "verdict_correct": 3,
+      "evidence_checked": 4,
+      "evidence_correct": 2,
+      "missed": [
+        "Hands-on tech interest",
+        "Problem solving and analytical thinking"
+      ],
+      "extra": [
+        "AI agents",
+        "Prompt engineering",
+        "Zapier",
+        "Make.com",
+        "Power Automate",
+        "AI integration",
+        "AI documentation",
+        "Chatbots",
+        "Data privacy",
+        "Cybersecurity",
+        "Responsible AI",
+        "AI development",
+        "Networking",
+        "Computer Science",
+        "Data Analytics"
+      ],
+      "verdict_errors": [
+        {
+          "requirement": "Zapier",
+          "expected": "met",
+          "got": "partial"
+        }
+      ],
+      "unsafe_recommendations_removed": 0,
+      "seconds": 9.1,
+      "run": 3
+    }
+  ],
+  "failures": []
+}

@@ -21,7 +21,7 @@
      "aliases": ["practical, maintainable and well structured solutions", "requirements into solutions"],
      "importance": "must_have", "verdict": "met", "evidence": ["experience_2", "experience_8"],
      "note": "experience_2: translating technical requirements into a practical platform."},
-    {"name": "Continuous learning", "aliases": ["curiosity", "curiosity about emerging engineering technologies", "continuous learning mindset"],
+    {"name": "Continuous learning", "aliases": ["curiosity", "curiosity about emerging engineering technologies", "continuous learning mindset", "emerging engineering technologies"],
      "importance": "must_have", "verdict": "partial", "evidence": ["certifications_1"],
      "note": "ML Specialization after the Master's; curiosity itself not shown."},
     {"name": "Communication and collaboration",

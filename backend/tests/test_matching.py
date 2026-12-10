@@ -27,3 +27,10 @@ def test_a_duplicate_extraction_counts_as_extra():
     result = pair_requirements([{"name": "Python"}, {"name": "Python"}], [label("Python")])
     assert len(result["pairs"]) == 1
     assert len(result["extra"]) == 1
+    
+def test_containment_pairs_reworded_requirements():
+    labelled = [label("Maintainable, scalable system design"), label("Python")]
+    extracted = [{"name": "System design"}, {"name": "AI"}]
+    result = pair_requirements(extracted, labelled)
+    assert [(l.name, e["name"]) for l, e in result["pairs"]] == [("Maintainable, scalable system design", "System design")]
+    assert [r["name"] for r in result["extra"]] == ["AI"]

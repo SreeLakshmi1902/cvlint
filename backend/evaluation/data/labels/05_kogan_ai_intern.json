@@ -14,12 +14,12 @@
     {"name": "Zapier", "aliases": ["Make.com", "Power Automate", "OpenAI API", "OpenAI APIs", "automation tools"],
      "importance": "must_have", "verdict": "met", "evidence": ["skills_1", "projects_1", "projects_2"],
      "note": "'or' list; OpenAI API use satisfies it."},
-    {"name": "Problem solving and analytical thinking", "aliases": ["problem solver", "analytical thinker", "scripts", "automation"],
+    {"name": "Problem solving and analytical thinking", "aliases": ["problem solver", "analytical thinker", "scripts", "automation", "problem solving", "analytical thinking"],
      "importance": "must_have", "verdict": "partial", "evidence": ["experience_15", "projects_1"],
      "note": "Analytical problem solving shown; automating repetitive tasks with scripts not shown."},
     {"name": "Communication", "aliases": ["excellent verbal and written communication", "explain technical solutions to non-technical people"],
      "importance": "must_have", "verdict": "met", "evidence": ["experience_4", "experience_3", "experience_5"]},
-    {"name": "Recent IT or Computer Science degree", "aliases": ["degree", "education", "Information Technology", "Computer Science", "Data Analytics"],
+    {"name": "Recent IT or Computer Science degree", "aliases": ["degree", "education", "Information Technology", "Computer Science", "Data Analytics", "degree in Information Technology", "degree in Computer Science", "degree in Data Analytics", "degree in IT/CS/Data Analytics"],
      "importance": "must_have", "verdict": "met", "evidence": ["education_1", "education_2"],
      "note": "Master of AI completed Dec 2025 (about 11 months before posting); related field."}
   ]

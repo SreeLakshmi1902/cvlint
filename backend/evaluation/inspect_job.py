@@ -22,6 +22,7 @@ def main() -> None:
         print(f"    reason: {r['verdict_reason']}")
         for note in r.get("guardrail_notes", []):
             print(f"    guardrail: {note}")
+    print(f"\nFiltered out: {', '.join(result['filtered_out']) or '-'}")
 
 if __name__ == "__main__":
     main()

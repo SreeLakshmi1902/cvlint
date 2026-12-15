@@ -36,3 +36,7 @@ def test_min_years_is_shown_to_the_verdict_model():
     requirement = {**REQUIREMENTS[0], "min_years": 2.0}
     line = build_requirement_lines([requirement])
     assert "(must have, at least 2 years)" in line
+
+def test_keyword_match_is_shown_to_the_verdict_model():
+    requirement = {**REQUIREMENTS[0], "status": "matched", "matched_as": "OpenAI API"}
+    assert build_requirement_lines([requirement]).endswith("| resume mentions: OpenAI API")

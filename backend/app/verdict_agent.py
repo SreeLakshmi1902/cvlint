@@ -26,6 +26,7 @@ Rules:
 - The summary is the candidate's own claim; prefer experience, project and education bullets.
 - "Professional" or "commercial" experience counts only work roles, not education or personal projects.
 - A requirement listing alternatives joined by "or" is met if the bullets show any one of them.
+- "resume mentions" means that term appears in the resume text; use the bullets to judge how well the requirement is shown.
 """
 
 def build_requirement_lines(requirements: list[dict]) -> str:
@@ -35,7 +36,8 @@ def build_requirement_lines(requirements: list[dict]) -> str:
         importance = r["importance"].replace("_", " ")
         years = f", at least {r['min_years']:g} years" if r.get("min_years") else ""
         candidates = ", ".join(r["candidate_ids"])
-        lines.append(f'- req_{number}: {name} ({importance}{years}): "{r["source_quote"]}" | candidates: {candidates}')
+        found = f' | resume mentions: {r["matched_as"]}' if r.get("status") == "matched" and r.get("matched_as") else ""
+        lines.append(f'- req_{number}: {name} ({importance}{years}): "{r["source_quote"]}" | candidates: {candidates}{found}')
     return "\n".join(lines)
 
 def build_verdict_prompt(requirements: list[dict], evidence_chunks: list[dict]) -> str:

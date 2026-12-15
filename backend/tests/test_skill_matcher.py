@@ -44,3 +44,11 @@ def test_coverage_weights_must_haves_double():
 def test_coverage_is_none_without_technical_requirements():
     result = match_requirements([req("Communication", category="soft_skill")], RESUME_SKILLS, RESUME_TEXT)
     assert result["technical_coverage"] is None
+    
+def test_plurals_match_their_singular():
+    assert canonical_forms("OpenAI APIs") & canonical_forms("OpenAI API")
+    assert canonical_forms("Vector databases") & canonical_forms("vector database")
+
+def test_short_words_and_double_s_are_not_singularised():
+    assert "aw" not in canonical_forms("AWS")
+    assert "acces" not in canonical_forms("access")

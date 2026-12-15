@@ -34,6 +34,13 @@ def strip_generic_words(term: str) -> str:
         words.pop()
     return " ".join(words)
 
+def singular(term: str) -> str:
+    words = term.split()
+    last = words[-1]
+    if len(last) > 3 and last.isalpha() and last.endswith("s") and not last.endswith(("ss", "js")):
+        words[-1] = last[:-1]
+    return " ".join(words)
+
 def canonical_forms(term: str) -> set[str]:
     term = re.sub(r"\s+", " ", term.lower()).strip().rstrip(".")
     variants = {term, strip_generic_words(term)}
@@ -41,6 +48,7 @@ def canonical_forms(term: str) -> set[str]:
     if inner:
         variants.add(re.sub(r"\s*\([^)]*\)", "", term).strip())
         variants.add(inner.group(1).strip())
+    variants |= {singular(v) for v in list(variants) if v}
     return {ALIASES.get(variant, variant) for variant in variants if variant}
 
 def add_implications(skills: set[str]) -> set[str]:

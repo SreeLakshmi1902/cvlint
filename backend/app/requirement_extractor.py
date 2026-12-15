@@ -65,3 +65,52 @@ def merge_or_alternatives(requirements: list[dict]) -> list[dict]:
             position_by_quote[quote] = len(merged)
         merged.append({**requirement, "alternatives": list(requirement.get("alternatives", []))})
     return merged
+
+SECTION_HEADINGS = {
+    "responsibilities": ("what you'll do", "what you will do", "what you'll build", "your work will include",
+                         "responsibilities", "key responsibilities", "the role", "about the role", "day to day",
+                         "in this role"),
+    "requirements": ("requirements", "what you'll need", "what you will need", "what you'll bring",
+                     "what you will bring", "we're looking for", "we are looking for", "your toolkit",
+                     "about you", "qualifications", "preferred skills", "preferred qualifications", "skills", "skills and experience", "key skills", "nice to have", "preferred", "bonus"),
+    "other": ("about the job", "about us", "the foundation", "what we offer", "benefits", "how you work",
+              "why join"),
+}
+
+DROPPED_SECTIONS = ("responsibilities", "other")
+
+def heading_section(line: str) -> str | None:
+    text = line.strip().rstrip(":").strip()
+    for section, phrases in SECTION_HEADINGS.items():
+        if text in phrases:
+            return section
+    return None
+
+def line_sections(job_description: str) -> list[tuple[str, str]]:
+    lines = [normalize_text(line) for line in job_description.splitlines()]
+    has_requirements = any(heading_section(line) == "requirements" for line in lines)
+    current = "other" if has_requirements else "unknown"
+    result = []
+    for line in lines:
+        section = heading_section(line)
+        if section:
+            current = section
+        elif line:
+            result.append((line, current))
+    return result
+
+def quote_section(quote: str, sections: list[tuple[str, str]]) -> str:
+    found = {section for line, section in sections if quote in line}
+    if not found or "requirements" in found or "unknown" in found:
+        return "requirements" if "requirements" in found else "unknown"
+    return "responsibilities" if "responsibilities" in found else "other"
+
+def drop_non_requirement_sections(requirements: list[dict], job_description: str) -> tuple[list[dict], list[dict]]:
+    sections = line_sections(job_description)
+    kept, dropped = [], []
+    for requirement in requirements:
+        section = "unknown"
+        if requirement.get("quote_verified"):
+            section = quote_section(normalize_text(requirement["source_quote"]), sections)
+        (dropped if section in DROPPED_SECTIONS else kept).append(requirement)
+    return kept, dropped

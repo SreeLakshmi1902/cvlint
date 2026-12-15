@@ -1,7 +1,7 @@
 from app.requirement_extractor import verify_quotes
 from app.schemas import JobRequirements, Requirement
 
-from app.requirement_extractor import merge_or_alternatives
+from app.requirement_extractor import merge_or_alternatives, drop_non_requirement_sections
 
 JD = """Requirements:
 - 2+ years of professional experience with Python
@@ -54,3 +54,35 @@ def test_unverified_quotes_are_never_merged():
     quote = "Zapier or Make.com"
     assert len(merge_or_alternatives([req("Zapier", quote, verified=False),
                                       req("Make.com", quote, verified=False)])) == 2
+    
+SECTIONED_JD = """AI Engineer
+We build AI products for customers.
+What you'll do:
+* Build AI agents and chatbots
+What you'll need:
+* Experience with Python and prompt engineering
+* Clear communication
+What we offer:
+* Free lunch
+"""
+
+def test_requirements_from_duties_intro_and_benefits_are_dropped():
+    reqs = [req("AI agents", "Build AI agents"), req("Python", "Experience with Python"),
+            req("Lunch", "Free lunch"), req("AI products", "We build AI products")]
+    kept, dropped = drop_non_requirement_sections(reqs, SECTIONED_JD)
+    assert [r["name"] for r in kept] == ["Python"]
+    assert [r["name"] for r in dropped] == ["AI agents", "Lunch", "AI products"]
+
+def test_quote_in_both_duties_and_requirements_is_kept():
+    jd = SECTIONED_JD.replace("Build AI agents and chatbots", "Build AI agents using prompt engineering")
+    kept, _ = drop_non_requirement_sections([req("Prompt engineering", "prompt engineering")], jd)
+    assert len(kept) == 1
+
+def test_nothing_is_dropped_without_a_requirements_heading():
+    jd = "Build AI agents.\nPython is essential."
+    kept, dropped = drop_non_requirement_sections([req("AI agents", "Build AI agents")], jd)
+    assert dropped == []
+
+def test_unverified_quotes_are_kept():
+    kept, _ = drop_non_requirement_sections([req("X", "Build AI agents", verified=False)], SECTIONED_JD)
+    assert len(kept) == 1

@@ -25,6 +25,8 @@ def print_score(score: dict) -> None:
         print(f"    missed: {', '.join(score['missed'])}")
     if score["extra"]:
         print(f"    extra: {', '.join(score['extra'])}")
+    if score.get("filtered_out"):
+        print(f"    filtered out: {', '.join(score['filtered_out'])}")
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate cvlint against labelled jobs.")

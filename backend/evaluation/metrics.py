@@ -38,6 +38,7 @@ def score_job(result: dict, label: JobLabel) -> dict:
         "verdict_errors": verdict_errors,
         "unsafe_recommendations_removed": len(result["llm_critique"].get("recommendation_notes", [])),
         "seconds": result["timings"]["total_seconds"],
+        "filtered_out": result.get("filtered_out", []),
     }
 
 def summarize(job_scores: list[dict]) -> dict:

@@ -46,3 +46,15 @@ precision 0.478 -> 0.714, recall 0.817 -> 0.708, verdict acc 0.753, evidence 0.8
   verdict "Microsoft Foundry: met".
 - Job 01 Python "met" 3/3; watch whether the hint biases years requirements.
   Results: eval_20261215_155313.json
+
+## Section filter + rescue (15 Dec)
+
+Results: eval_20261215_165159.json
+recall 0.783, precision 0.723, verdict acc 0.702, evidence 0.830
+(macro: recall 0.772, precision 0.752, verdict 0.716)
+
+- vs 10 Dec baseline: precision +0.25, recall - 0.03 (within noise). First clear improvement.
+- Rescue restored job 02's C#/.NET/Azure/GitHub and most of job 03 (run 1).
+- Remaining: extraction sometimes returns 3 - 5 requirements (jobs 03, 05);
+  Microsoft Foundry "met" in 3/3 runs (keyword hint via "agent" in Multi-Agent Systems);
+  GitHub and soft skills judged generously; or-list split with separate quotes (job 05).

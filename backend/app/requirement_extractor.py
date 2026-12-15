@@ -3,6 +3,8 @@ import re
 from app.llm_client import generate_structured
 from app.schemas import JobRequirements
 
+from app.skill_matcher import text_forms
+
 EXTRACTION_PROMPT = """You extract candidate requirements from a job description for resume matching.
 
 Rules:
@@ -112,5 +114,16 @@ def drop_non_requirement_sections(requirements: list[dict], job_description: str
         section = "unknown"
         if requirement.get("quote_verified"):
             section = quote_section(normalize_text(requirement["source_quote"]), sections)
-        (dropped if section in DROPPED_SECTIONS else kept).append(requirement)
+        if section in DROPPED_SECTIONS and not named_in_requirements(requirement, sections):
+            dropped.append(requirement)
+        else:
+            kept.append(requirement)
     return kept, dropped
+
+def mentioned_in(form: str, text: str) -> bool:
+    return re.search(rf"(?<!\w){re.escape(form)}(?!\w)", text) is not None
+
+def named_in_requirements(requirement: dict, sections: list[tuple[str, str]]) -> bool:
+    text = " ".join(line for line, section in sections if section == "requirements")
+    options = [requirement["name"], *requirement.get("alternatives", [])]
+    return any(mentioned_in(form, text) for option in options for form in text_forms(option))

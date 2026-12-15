@@ -86,3 +86,8 @@ def test_nothing_is_dropped_without_a_requirements_heading():
 def test_unverified_quotes_are_kept():
     kept, _ = drop_non_requirement_sections([req("X", "Build AI agents", verified=False)], SECTIONED_JD)
     assert len(kept) == 1
+    
+def test_duty_quote_is_kept_when_the_name_appears_in_requirements():
+    kept, dropped = drop_non_requirement_sections([req("Python", "Build AI agents and chatbots")], SECTIONED_JD)
+    assert [r["name"] for r in kept] == ["Python"]
+    assert dropped == []

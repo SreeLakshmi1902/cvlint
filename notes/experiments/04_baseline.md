@@ -33,3 +33,16 @@ Findings:
 - Run-to-run noise = ±0.03 on 5 jobs × 3 runs; extraction count varies widely
   (job 03: 4/11/5 requirements). Only large, consistent effects are detectable.
 - Pairing checked by hand: no wrong pairs; strictness holds.
+
+## Section filter (15 Dec)
+
+Plural matching + keyword hint + section filter:
+precision 0.478 -> 0.714, recall 0.817 -> 0.708, verdict acc 0.753, evidence 0.810.
+
+- Recall drop: requirements quoted from duties/header lines while also listed in
+  the requirements section (job 03: 5 misses; job 02 run 2: C#/.NET/Azure/GitHub
+  quoted from the header). Fix: keep if the name appears in the requirements section.
+- Keyword hint misled: "agent frameworks" -> "agent" matched "Multi-Agent Systems";
+  verdict "Microsoft Foundry: met".
+- Job 01 Python "met" 3/3; watch whether the hint biases years requirements.
+  Results: eval_20261215_155313.json

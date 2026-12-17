@@ -41,9 +41,9 @@ def singular(term: str) -> str:
         words[-1] = last[:-1]
     return " ".join(words)
 
-def canonical_forms(term: str) -> set[str]:
+def canonical_forms(term: str, strip_generic: bool = True) -> set[str]:
     term = re.sub(r"\s+", " ", term.lower()).strip().rstrip(".")
-    variants = {term, strip_generic_words(term)}
+    variants = {term, strip_generic_words(term)} if strip_generic else {term}
     inner = re.search(r"\(([^)]+)\)", term)
     if inner:
         variants.add(re.sub(r"\s*\([^)]*\)", "", term).strip())
@@ -67,8 +67,8 @@ KEYWORD_CHECKABLE = {"technical"}
 IMPORTANCE_WEIGHT = {"must_have": 2, "nice_to_have": 1}
 MIN_TEXT_MATCH_LENGTH = 3
 
-def text_forms(term: str) -> set[str]:
-    forms = canonical_forms(term)
+def text_forms(term: str, strip_generic: bool = True) -> set[str]:
+    forms = canonical_forms(term, strip_generic)
     forms |= {alias for alias, canonical in ALIASES.items() if canonical in forms}
     return forms
 
@@ -77,12 +77,12 @@ def appears_in_text(form: str, text: str) -> bool:
         return False
     return re.search(rf"(?<!\w){re.escape(form)}(?!\w)", text) is not None
 
-def find_match(requirement: dict, skill_set: set[str], resume_text: str) -> str | None:
+def find_match(requirement: dict, skill_set: set[str], resume_text: str, strip_generic: bool = True) -> str | None:
     options = [requirement["name"], *requirement.get("alternatives", [])]
     for option in options:
-        if canonical_forms(option) & skill_set:
+        if canonical_forms(option, strip_generic) & skill_set:
             return option
-        if any(appears_in_text(form, resume_text) for form in text_forms(option)):
+        if any(appears_in_text(form, resume_text) for form in text_forms(option, strip_generic)):
             return option
     return None
 
@@ -93,13 +93,14 @@ def match_requirements(requirements: list[dict], resume_skills: list[str], resum
     results = []
     for requirement in requirements:
         matched_as = find_match(requirement, skill_set, text)
+        matched_fully = matched_as is not None and find_match(requirement, skill_set, text, strip_generic=False) is not None
         if matched_as:
             status = "matched"
         elif requirement["category"] in KEYWORD_CHECKABLE:
             status = "missing"
         else:
             status = "needs_review"
-        results.append({**requirement, "status": status, "matched_as": matched_as})
+        results.append({**requirement, "status": status, "matched_as": matched_as, "matched_fully": matched_fully})
 
     checkable = [r for r in results if r["category"] in KEYWORD_CHECKABLE]
     total = sum(IMPORTANCE_WEIGHT[r["importance"]] for r in checkable)

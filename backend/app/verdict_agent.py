@@ -36,7 +36,7 @@ def build_requirement_lines(requirements: list[dict]) -> str:
         importance = r["importance"].replace("_", " ")
         years = f", at least {r['min_years']:g} years" if r.get("min_years") else ""
         candidates = ", ".join(r["candidate_ids"])
-        found = f' | resume mentions: {r["matched_as"]}' if r.get("status") == "matched" and r.get("matched_as") else ""
+        found = f' | resume mentions: {r["matched_as"]}' if r.get("matched_fully") else ""
         lines.append(f'- req_{number}: {name} ({importance}{years}): "{r["source_quote"]}" | candidates: {candidates}{found}')
     return "\n".join(lines)
 

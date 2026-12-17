@@ -52,3 +52,13 @@ def test_plurals_match_their_singular():
 def test_short_words_and_double_s_are_not_singularised():
     assert "aw" not in canonical_forms("AWS")
     assert "acces" not in canonical_forms("access")
+
+def test_match_through_a_stripped_generic_word_is_not_a_full_match():
+    result = match_requirements([req("Agent frameworks")], [], "coursework in multi-agent systems")
+    requirement = result["requirements"][0]
+    assert requirement["status"] == "matched"
+    assert requirement["matched_fully"] is False
+
+def test_full_name_match_is_a_full_match():
+    result = match_requirements([req("OpenAI APIs")], ["OpenAI API"], "")
+    assert result["requirements"][0]["matched_fully"] is True

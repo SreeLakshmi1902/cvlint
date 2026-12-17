@@ -40,3 +40,11 @@ def test_min_years_is_shown_to_the_verdict_model():
 def test_keyword_match_is_shown_to_the_verdict_model():
     requirement = {**REQUIREMENTS[0], "status": "matched", "matched_as": "OpenAI API"}
     assert build_requirement_lines([requirement]).endswith("| resume mentions: OpenAI API")
+    
+def test_keyword_match_is_shown_to_the_verdict_model():
+    requirement = {**REQUIREMENTS[0], "status": "matched", "matched_as": "OpenAI API", "matched_fully": True}
+    assert build_requirement_lines([requirement]).endswith("| resume mentions: OpenAI API")
+
+def test_partial_keyword_match_is_not_shown():
+    requirement = {**REQUIREMENTS[0], "status": "matched", "matched_as": "agent frameworks", "matched_fully": False}
+    assert "resume mentions" not in build_requirement_lines([requirement])

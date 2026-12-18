@@ -1,7 +1,7 @@
 from app.requirement_extractor import verify_quotes
 from app.schemas import JobRequirements, Requirement
 
-from app.requirement_extractor import merge_or_alternatives, drop_non_requirement_sections
+from app.requirement_extractor import merge_or_alternatives, drop_non_requirement_sections, merge_adjacent_alternatives
 
 JD = """Requirements:
 - 2+ years of professional experience with Python
@@ -91,3 +91,21 @@ def test_duty_quote_is_kept_when_the_name_appears_in_requirements():
     kept, dropped = drop_non_requirement_sections([req("Python", "Build AI agents and chatbots")], SECTIONED_JD)
     assert [r["name"] for r in kept] == ["Python"]
     assert dropped == []
+
+LIST_JD = """You've used tools like Zapier, Make.com, Power Automate, or OpenAI APIs.
+Experience with Docker and Kubernetes.
+AWS (preferred), Azure, or GCP."""
+
+def test_adjacent_items_of_an_or_list_are_merged():
+    reqs = [req(n, n) for n in ("Zapier", "Make.com", "Power Automate", "OpenAI APIs")]
+    result = merge_adjacent_alternatives(reqs, LIST_JD)
+    assert [r["name"] for r in result] == ["Zapier"]
+    assert result[0]["alternatives"] == ["Make.com", "Power Automate", "OpenAI APIs"]
+
+def test_and_lists_are_not_merged_by_adjacency():
+    result = merge_adjacent_alternatives([req("Docker", "Docker"), req("Kubernetes", "Kubernetes")], LIST_JD)
+    assert len(result) == 2
+
+def test_parenthetical_notes_do_not_break_a_list():
+    result = merge_adjacent_alternatives([req("AWS", "AWS"), req("Azure", "Azure"), req("GCP", "GCP")], LIST_JD)
+    assert [r["name"] for r in result] == ["AWS"]

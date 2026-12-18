@@ -127,3 +127,52 @@ def named_in_requirements(requirement: dict, sections: list[tuple[str, str]]) ->
     text = " ".join(line for line, section in sections if section == "requirements")
     options = [requirement["name"], *requirement.get("alternatives", [])]
     return any(mentioned_in(form, text) for option in options for form in text_forms(option))
+
+def fold_into(target: dict, other: dict) -> None:
+    names = [other["name"], *other.get("alternatives", [])]
+    target["alternatives"] = list(dict.fromkeys(
+        [*target["alternatives"], *(n for n in names if n != target["name"])]))
+    if IMPORTANCE_RANK[other["importance"]] > IMPORTANCE_RANK[target["importance"]]:
+        target["importance"] = other["importance"]
+        
+LIST_GAP = re.compile(r"[\s,/]*(?:\bor\b)?[\s,/]*")
+
+def locate(quote: str, lines: list[str]) -> tuple[int, int, int] | None:
+    for line_no, line in enumerate(lines):
+        start = line.find(quote)
+        if start != -1:
+            return line_no, start, start + len(quote)
+    return None
+
+def merge_adjacent_alternatives(requirements: list[dict], job_description: str) -> list[dict]:
+    lines = [normalize_text(line) for line in job_description.splitlines()]
+    reqs = [{**r, "alternatives": list(r.get("alternatives", []))} for r in requirements]
+    located = []
+    for position, r in enumerate(reqs):
+        if r.get("quote_verified"):
+            spot = locate(normalize_text(r["source_quote"]), lines)
+            if spot:
+                located.append((*spot, position))
+    located.sort()
+
+    groups, group, has_or, previous = [], [], False, None
+    for line_no, start, end, position in located:
+        if previous and previous[0] == line_no and start >= previous[2]:
+            gap = re.sub(r"\([^)]*\)", "", lines[line_no][previous[2]:start])
+            if LIST_GAP.fullmatch(gap):
+                group.append(position)
+                has_or = has_or or bool(OR_WORD.search(gap))
+                previous = (line_no, start, end)
+                continue
+        if len(group) > 1 and has_or:
+            groups.append(group)
+        group, has_or, previous = [position], False, (line_no, start, end)
+    if len(group) > 1 and has_or:
+        groups.append(group)
+
+    absorbed = set()
+    for group in groups:
+        for position in group[1:]:
+            fold_into(reqs[group[0]], reqs[position])
+            absorbed.add(position)
+    return [r for position, r in enumerate(reqs) if position not in absorbed]

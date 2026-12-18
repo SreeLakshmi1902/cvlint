@@ -59,7 +59,7 @@ recall 0.783, precision 0.723, verdict acc 0.702, evidence 0.830
   Microsoft Foundry "met" in 3/3 runs (keyword hint via "agent" in Multi-Agent Systems);
   GitHub and soft skills judged generously; or-list split with separate quotes (job 05).
 
-Under Investigation 
+Under Investigation
 
 ## Adjacency merge + full-match hint (18 Dec)
 
@@ -70,3 +70,24 @@ recall 0.725, precision 0.763, verdict acc 0.828, evidence 0.426 (under investig
 - Rescue missed "API" because the requirements text says "APIs" (plural) -> fix.
 - Verdict accuracy partly a composition effect (fewer soft skills extracted).
 - Microsoft Foundry still met/partial in 2/3 runs despite the hint fix.
+
+## 18 Dec: adjacency merge + full-match hint + plural rescue
+
+Valid run: eval_20261218_140057 (5 jobs x 3 runs, old resume)
+
+| Metric            | 15 Dec | 18 Dec |
+| ----------------- | ------ | ------ |
+| Recall            | 0.783  | 0.783  |
+| Precision         | 0.723  | 0.686  |
+| Verdict accuracy  | 0.702  | 0.787  |
+| Evidence accuracy | 0.830  | 0.769  |
+
+- Verdict accuracy +0.085 (beyond +/- 0.03 noise); Microsoft Foundry wrong 1/3 runs (was 3/3).
+- Precision -0.04: extraction splits rows (security / maintainability / production support;
+  guardrails / evaluation / observability).
+- Evidence errors: some look like label gaps (education_3, experience_3, experience_9);
+  summary_1 cited 5 times (needs a rule); GitHub cited via Copilot bullets.
+
+Invalid runs: eval_20261218_121934, _131454, _134622 used the new resume, so chunk IDs
+no longer matched the labels (evidence accuracy dropped to ~0.44). Lesson: freeze the
+evaluation resume.

@@ -58,3 +58,15 @@ recall 0.783, precision 0.723, verdict acc 0.702, evidence 0.830
 - Remaining: extraction sometimes returns 3 - 5 requirements (jobs 03, 05);
   Microsoft Foundry "met" in 3/3 runs (keyword hint via "agent" in Multi-Agent Systems);
   GitHub and soft skills judged generously; or-list split with separate quotes (job 05).
+
+Under Investigation 
+
+## Adjacency merge + full-match hint (18 Dec)
+
+Results: eval_20261218_121934.json
+recall 0.725, precision 0.763, verdict acc 0.828, evidence 0.426 (under investigation)
+
+- Adjacency merge works: no split tool extras in job 05.
+- Rescue missed "API" because the requirements text says "APIs" (plural) -> fix.
+- Verdict accuracy partly a composition effect (fewer soft skills extracted).
+- Microsoft Foundry still met/partial in 2/3 runs despite the hint fix.

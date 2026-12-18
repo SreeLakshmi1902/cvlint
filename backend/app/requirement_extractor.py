@@ -126,7 +126,7 @@ def mentioned_in(form: str, text: str) -> bool:
 def named_in_requirements(requirement: dict, sections: list[tuple[str, str]]) -> bool:
     text = " ".join(line for line, section in sections if section == "requirements")
     options = [requirement["name"], *requirement.get("alternatives", [])]
-    return any(mentioned_in(form, text) for option in options for form in text_forms(option))
+    return any(mentioned_in(form, text) or mentioned_in(form + "s", text) for option in options for form in text_forms(option))
 
 def fold_into(target: dict, other: dict) -> None:
     names = [other["name"], *other.get("alternatives", [])]

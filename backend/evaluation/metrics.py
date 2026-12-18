@@ -22,8 +22,11 @@ def score_job(result: dict, label: JobLabel) -> dict:
     ]
     evidence_checks = [(lr, er) for lr, er in pairs
                        if lr.verdict in SUPPORTED and er["verdict"] in SUPPORTED]
-    evidence_correct = sum(1 for lr, er in evidence_checks
-                           if set(er["verdict_evidence"]) & set(lr.evidence))
+    evidence_errors = [
+        {"requirement": lr.name, "acceptable": lr.evidence, "cited": er["verdict_evidence"]}
+        for lr, er in evidence_checks if not set(er["verdict_evidence"]) & set(lr.evidence)
+    ]
+    evidence_correct = len(evidence_checks) - len(evidence_errors)
 
     return {
         "job": label.id,

@@ -27,6 +27,9 @@ def print_score(score: dict) -> None:
         print(f"    extra: {', '.join(score['extra'])}")
     if score.get("filtered_out"):
         print(f"    filtered out: {', '.join(score['filtered_out'])}")
+    for error in score.get("evidence_errors", []):
+        print(f"    evidence error: {error['requirement']} cited {', '.join(error['cited']) or '-'}; "
+              f"acceptable {', '.join(error['acceptable'])}")
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate cvlint against labelled jobs.")

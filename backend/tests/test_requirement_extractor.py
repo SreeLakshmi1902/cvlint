@@ -109,3 +109,8 @@ def test_and_lists_are_not_merged_by_adjacency():
 def test_parenthetical_notes_do_not_break_a_list():
     result = merge_adjacent_alternatives([req("AWS", "AWS"), req("Azure", "Azure"), req("GCP", "GCP")], LIST_JD)
     assert [r["name"] for r in result] == ["AWS"]
+    
+def test_rescue_finds_the_plural_form_in_requirements():
+    jd = "What you'll do:\n* Develop APIs\nWhat you'll need:\n* Experience building enterprise APIs"
+    kept, _ = drop_non_requirement_sections([req("API", "Develop APIs")], jd)
+    assert len(kept) == 1

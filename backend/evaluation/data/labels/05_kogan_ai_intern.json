@@ -20,7 +20,7 @@
     {"name": "Communication", "aliases": ["excellent verbal and written communication", "explain technical solutions to non-technical people"],
      "importance": "must_have", "verdict": "met", "evidence": ["experience_4", "experience_3", "experience_5"]},
     {"name": "Recent IT or Computer Science degree", "aliases": ["degree", "education", "Information Technology", "Computer Science", "Data Analytics", "degree in Information Technology", "degree in Computer Science", "degree in Data Analytics", "degree in IT/CS/Data Analytics"],
-     "importance": "must_have", "verdict": "met", "evidence": ["education_1", "education_2"],
+     "importance": "must_have", "verdict": "met", "evidence": ["education_1", "education_2", "education_3"],
      "note": "Master of AI completed Dec 2025 (about 11 months before posting); related field."}
   ]
 }

@@ -7,7 +7,7 @@
   "requirements": [
     {"name": "Building software, automation or data solutions",
      "aliases": ["collaborative engineering environments", "software development", "automation", "data solutions"],
-     "importance": "must_have", "verdict": "met", "evidence": ["experience_7", "experience_10", "experience_11"],
+     "importance": "must_have", "verdict": "met", "evidence": ["experience_7", "experience_10", "experience_11", "experience_9"],
      "note": "Software in Agile teams shown; 'or' means software alone satisfies it."},
     {"name": "AI powered development tools",
      "aliases": ["AI enabled development tools", "AI coding assistants", "enthusiasm to deepen your capability"],
@@ -26,7 +26,7 @@
      "note": "ML Specialization after the Master's; curiosity itself not shown."},
     {"name": "Communication and collaboration",
      "aliases": ["communication", "clear communication", "collaboration", "work effectively across diverse teams"],
-     "importance": "must_have", "verdict": "met", "evidence": ["experience_4", "experience_5", "experience_10"]},
+     "importance": "must_have", "verdict": "met", "evidence": ["experience_4", "experience_5", "experience_10", "experience_3"]},
     {"name": "Sound judgement", "aliases": ["judgement"], "importance": "must_have", "verdict": "missing",
      "note": "Balancing speed, quality and reliability is not evidenced on the resume."}
   ]

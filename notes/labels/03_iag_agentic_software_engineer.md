@@ -38,3 +38,12 @@ What You'll Bring
 - Confirmed certifications_1 = Machine Learning Specialization (parser reads the
   Certifications section).
 - Expected scores: recall about 4/7, precision about 4/8, verdicts about 3/4.
+
+## Label changes
+
+- 19 Dec: "Building software, automation or data solutions": added experience_9.
+  DevOps work building, testing and deploying features with CI/CD counts as building software.
+  Found while reviewing evidence errors (model cited it in 2 of 3 runs).
+- 19 Dec: "Communication and collaboration": added experience_3.
+  Technical documentation written for researchers counts as written communication (weaker evidence;
+  shows communication, not collaboration). Found while reviewing evidence errors.

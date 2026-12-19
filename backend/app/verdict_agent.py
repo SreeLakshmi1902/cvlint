@@ -27,6 +27,7 @@ Rules:
 - "Professional" or "commercial" experience counts only work roles, not education or personal projects.
 - A requirement listing alternatives joined by "or" is met if the bullets show any one of them.
 - "resume mentions" means that term appears in the resume text; use the bullets to judge how well the requirement is shown.
+- Soft skills such as communication and collaboration are shown by activities, not by the word itself: writing documentation, presenting, producing demos or videos, or facilitating events shows communication; working in or with a team shows collaboration. Use "partial" if the bullets show only one part of the requirement (for example written but not verbal communication).
 """
 
 def build_requirement_lines(requirements: list[dict]) -> str:

@@ -36,3 +36,10 @@ What you'll need:
   skills_1 and integrated in projects_2" (also seen in job 03).
 - Weak citations: problem solving cites skill lists; communication cites a
   front-end bullet (experience_8).
+
+## Label changes
+
+- 19 Dec: "Recent IT or Computer Science degree": added education_3.
+  It is the only chunk under the Integrated MSc in Software Systems (an IT degree); degree
+  headings are not chunks, so this bullet is the only way to cite that degree.
+  Found while reviewing evidence errors (model cited it in 2 of 3 runs).

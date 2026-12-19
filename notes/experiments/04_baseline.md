@@ -91,3 +91,51 @@ Valid run: eval_20261218_140057 (5 jobs x 3 runs, old resume)
 Invalid runs: eval_20261218_121934, _131454, _134622 used the new resume, so chunk IDs
 no longer matched the labels (evidence accuracy dropped to ~0.44). Lesson: freeze the
 evaluation resume.
+
+## 19 Dec: label fixes, summary excluded from evidence, soft-skills rule
+
+### Changes
+
+1. Labels (after reviewing evidence errors; see notes/labels/03.md, 05.md):
+   - 03 "Building software, automation or data solutions": + experience_9
+   - 03 "Communication and collaboration": + experience_3
+   - 05 "Recent IT or Computer Science degree": + education_3 (only chunk under the
+     Integrated MSc in Software Systems)
+2. pipeline.py: `retrieve_evidence(..., skip_sections=("summary",))`. The summary is the
+   candidate's own claim; the prompt already said to prefer other bullets, but the model
+   still cited summary_1 in 5 runs, so this is now enforced in code. Checked first that
+   chunks carry `context` (role/degree heading) and that build_evidence_block shows it,
+   so degree and role information is not lost.
+3. VERDICT_PROMPT: soft skills are shown by activities (documentation, demos, videos,
+   facilitating -> communication; teamwork -> collaboration), with "partial" if only one
+   part is shown.
+
+### Results (5 jobs × 3 runs, frozen old resume)
+
+| Metric            | 18 Dec | 19 Dec (1+2) | 19 Dec (1+2+3) |
+| ----------------- | ------ | ------------ | -------------- |
+| Recall            | 0.783  | 0.783        | 0.767          |
+| Precision         | 0.686  | 0.667        | 0.780          |
+| Verdict accuracy  | 0.787  | 0.798        | 0.783          |
+| Evidence accuracy | 0.769  | 0.940        | 0.902          |
+
+Runs: eval_20261219_190452 (1+2), eval_20261219_200032 (1+2+3)
+
+### Findings
+
+- Evidence accuracy +0.13 to +0.17. Caveat: label fixes and the summary exclusion were
+  applied together, so the gain cannot be split between them; part of it comes from
+  widening the answer key after seeing model output.
+- Regression: Communication (job 05) went from correct to wrong in 3/3 runs once the
+  summary was excluded; the model had been relying on the summary's wording.
+- The soft-skills rule recovered only 1/3 and did not make job 02 soft skills more
+  generous. Other changes are within ±0.03 noise (precision varies with extraction).
+- Root cause is retrieval: for "excellent verbal and written communication", the best
+  bullets (experience_3 documentation, experience_5 hackathon) are not in the candidates.
+  Rule kept (harmless); retrieval gap logged.
+
+### Open issues added
+
+- Soft-skill requirements don't retrieve activity bullets (possible fix: query expansion).
+- certifications_2 to _4 have no context (not linked to the ML Specialization).
+- GitHub still cited via Copilot bullets.

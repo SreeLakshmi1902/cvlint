@@ -34,7 +34,7 @@ def analyze(lines: list[dict], job_desc: str, timer: StepTimer | None = None) ->
     with timer.step("match_requirements"):
         match_result = match_requirements(requirements, resume_skills, resume_text)
     with timer.step("retrieve_evidence"):
-        requirements = retrieve_evidence(match_result["requirements"], chunks)
+        requirements = retrieve_evidence(match_result["requirements"], chunks, skip_sections=("summary",))
         evidence = collect_evidence(requirements, chunks)
     with timer.step("generate_verdicts"):
         requirements = generate_verdicts(requirements, evidence)

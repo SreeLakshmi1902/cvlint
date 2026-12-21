@@ -1,0 +1,77 @@
+Who we are
+
+E1 (formerly called EstimateOne) is a SaaS tender management platform connecting commercial builders with subcontractors and suppliers. Proudly named one of AFR's Best Places to Work in 2025, we're the market leader in Australia and New Zealand.
+
+Our scaleup vibe keeps things lively. We're passionate about setting clear, fair expectations and delivering results, with a genuine commitment to wellness and happiness that you'll truly experience.
+
+The Role
+
+We're looking for a Senior Software Engineer to join our Infrastructure team and help evolve the cloud infrastructure and engineering platforms that power E1.
+
+As a Senior Software Engineer, you'll take ownership of meaningful technical work across our multi-region cloud infrastructure and CI pipelines. You'll work closely with our Infrastructure Lead Engineer and the wider Product Engineering team to build reliable, secure and scalable systems that improve the experience of both our engineers and customers.
+
+We're not looking for someone who simply wants to maintain the status quo. We want someone who's curious, challenges existing ways of working and looks for opportunities to leave things better than they found them.
+
+As a Senior Software Engineer, you will:
+
+Evolve our cloud infrastructure across AWS and Cloudflare using infrastructure-as-code technologies, primarily Terraform.
+Design, implement and optimise CI pipelines using Buildkite.
+Contribute to engineering discussions around architecture and system design.
+Improve the reliability, security and maintainability of our existing systems.
+Use observability tools to investigate, diagnose and resolve infrastructure issues.
+Explore opportunities to leverage AI and automation to improve engineering workflows, while maintaining a strong focus on quality and risk.
+Share your expertise, mentor other engineers and contribute to a culture of continuous improvement.
+Collaborate with engineers across the business to improve their development experience.
+
+Importantly, this role does not require availability outside of working hours.
+
+About You
+
+You have strong technical foundations and experience working in infrastructure, platform engineering, DevOps or a similar software engineering role.
+You have experience managing cloud infrastructure and using infrastructure-as-code tools.
+You're comfortable designing and maintaining CI pipelines, containerised applications and serverless deployments.
+You have experience using observability tools to diagnose and resolve complex technical issues.
+You consider security, scalability and maintainability when designing and implementing solutions.
+You're comfortable independently owning and delivering technical work, while collaborating with others.
+You have a growth mindset and are curious about how AI can improve the way you work, while remaining accountable for the quality of your outputs.
+You're passionate about sharing knowledge, mentoring others and continuously improving the systems and teams around you.
+You are humble, hungry and smart.
+You're a team player and want the business to succeed.
+
+Our tech stack
+
+Below are some of the tools and technologies we work with day to day:
+
+Cloud infrastructure: AWS and Cloudflare
+Infrastructure as code: Terraform
+Containers and serverless: AWS ECS and AWS Lambda
+CI pipelines: Buildkite
+Observability: Datadog
+Databases: Aurora MySQL, Aurora PostgreSQL and DynamoDB
+Languages: Bash, Python, Go, TypeScript and PHP
+
+We don't expect you to have experience with every technology listed above. If you've worked with similar tools and are confident in your ability to transfer your skills, we'd love to hear from you.
+
+The ability to champion our company values matters to us; we care about our team and you'll be joining a group of people who want each other to be happy and successful. If youre a motivated, self-starter and passionate person, we need you in our team.
+
+To learn more about our values, check out our Nuts & Bolts (beware, it's huge!):
+
+https://shorturl.at/eo7WO
+
+Perks
+
+There's more to working at E1 than just creating game changing technology for the construction industry. We know that to reach the lofty goals we set ourselves we need to look after our team, our shareholders and the industry we serve. These are just a few of the things we offer:
+
+You'll get $3,000 per year to put towards your professional development and $500 towards your wellbeing.
+You'll get $500 each year to design your own WFH set up.
+You'll get 5 days entrepreneurial leave per year, to work on your side projects and make them come to life.
+Paid parental leave (16 weeks primary carer, 6 weeks secondary carer).
+Volunteer leave.
+We also match non-profit donations 2:1.
+Head to https://careers.estimateone.com/ to find out more.
+
+Salary
+
+We're transparent about salary ranges at E1, and that extends externally. Our salary range for this role is $140,000 to $155,000 + superannuation (depending on experience).
+
+E1 is an equal opportunity employer committed to providing a work environment which embraces and values diversity and inclusion. If you have any support or access requirements, please let us know when you apply so we can make your application process as smooth as possible.

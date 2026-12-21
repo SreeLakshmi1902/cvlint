@@ -1,0 +1,56 @@
+Work options: Hybrid
+
+About Us
+
+We're known for being the country's most popular rewards program, helping over 10 million Australians get more of what they value beyond the checkout. And through our extended network of partnerships with other nationally recognised brands, we make every day simpler, easier and more rewarding for our members. Plus, we're also the winner of Canstar Blue's 2023, 2024 and 2025 Most Satisfied Customer award for Rewards Programs
+
+But, we're more than the card you carry around in your wallet or the app on your phone! Our diverse team is located all over Australia, and our incredible office is located right in the heart of Melbourne CBD. Staying true to our flexible working policy and people-centric culture, we ensure all our team members are set up to work remotely across Australia. We are outcomes-focused, and everything we do is aligned with our core principles - Own, Act and Inspire. 
+
+Your Role
+
+This is a 12-month, full-time fixed-term contract. We'll begin reviewing applications the week commencing 11 January and will provide an update on your application as soon as possible.
+
+Design, build and maintain high-quality applications and services across frontend, backend, and integration layers.
+Develop modern, accessible, and responsive user experiences using contemporary web technologies and engineering practices.
+Build scalable APIs, backend services and integrations that support customer, partner, and internal business capabilities.
+Take ownership of solutions across the full software development lifecycle, from technical design and implementation through testing, deployment, observability and ongoing production support.
+Design and build production-ready applications that incorporate AI and generative AI capabilities, including Large Language Models (LLMs), AI APIs, agents, retrieval and intelligent automation patterns where appropriate.
+Apply established software engineering practices to AI-enabled systems, including automated testing, evaluation, observability, security, privacy, resilience, cost management and appropriate human oversight.
+Implement patterns such as structured outputs, tool/function calling, Retrieval-Augmented Generation (RAG), prompt and context management, model integration and AI-assisted workflows where they provide measurable value.
+Evaluate AI technologies pragmatically and determine when AI is appropriate versus conventional software engineering approaches.
+Contribute to reusable engineering patterns, guardrails and standards that enable teams to safely move AI capabilities from experimentation into production.
+Contribute to solution design and architectural decisions across frontend, backend, APIs, data, integration and cloud services.
+Design systems with security, privacy, performance, resilience, scalability and operational supportability built in from the outset.
+Identify technical risks, dependencies and trade-offs early and work with engineering and architecture teams to determine pragmatic solutions.
+Champion engineering practices including automated testing, code quality, peer review, CI/CD, Infrastructure as Code and production observability.
+Build software with production reliability in mind, including effective logging, monitoring, alerting, tracing and failure handling.
+Diagnose and resolve complex technical and production issues across application and integration layers.
+Continuously improve development practices, deployment automation and engineering productivity.
+Provide technical leadership within the engineering team through design reviews, code reviews, mentoring and hands-on engineering.
+Work closely with Product, Architecture, Engineering, Data, Security and other teams to deliver end-to-end outcomes.
+Support and mentor engineers
+
+Your Experience
+
+Strong experience designing, building, and operating modern full stack applications across frontend, backend, APIs, integrations, and cloud environments.
+Demonstrated experience delivering AI-enabled capabilities into real-world production environments, applying appropriate engineering practices around testing, evaluation, security, privacy, observability, and reliability.
+Experience with modern web technologies, APIs, distributed systems, cloud platforms, CI/CD, and contemporary software engineering practices.
+Experience designing and integrating with enterprise platforms and SaaS products.
+Familiarity with customer engagement and personalisation platforms, cloud data and analytics platforms, or workflow and orchestration technologies is highly desirable, but not essential.
+Experience working with event-driven architectures, asynchronous processing and complex enterprise integrations is desirable.
+Strong problem-solving skills with the ability to translate business and product requirements into pragmatic, scalable technical solutions.
+Experience providing technical leadership, mentoring engineers and contributing to engineering standards and practices.
+
+Your Benefits!
+
+We offer our valued team members a stack of exclusive benefits! To name a few...
+
+Flybuysflex | work from anywhere, measured on outcomes
+Two well-being days per year!
+Volunteer leave
+Ongoing learning & development programs and opportunities
+My Coles and Wesfarmers team member discount card
+Be Well Programs - Mind/Body/Soul
+Quarterly All Team events
+Hybrid social events
+New starter kit merchandise 

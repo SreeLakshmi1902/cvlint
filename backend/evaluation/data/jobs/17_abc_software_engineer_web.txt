@@ -1,0 +1,35 @@
+Flexible location inc remote within Australia
+Fixed Term Contract for 18 months, Commencing Jan 2027 
+15.4% ABC Nominated Super Contribution
+ 
+The Role
+
+This is an exciting opportunity for a Software Engineer to join ABC Digital Product and contribute to the development the ABC's Web and Web CTV products used by Australians every day.
+
+The Job
+
+Contribute to the development of innovative digital products and features across the ABC's web platforms, working closely with experienced engineers and technical leaders.
+Deliver high-quality technical solutions aligned with the team's engineering standards, architecture and long-term technology roadmap.
+Collaborate with teammates to plan, prioritise and deliver new product features and enhancements.
+Apply web development best practices across performance, security, accessibility and SEO, identifying opportunities to improve products and user experiences.
+Support the delivery of quality software within agreed timeframes and development cycles.
+Contribute to the design and development of reusable components and shared functionality used across multiple ABC digital products.
+Create and maintain clear technical documentation to support knowledge sharing, collaboration and ongoing product development.
+Maintain clear, accessible documentation of insights, data models and key decisions, enabling effective collaboration and supporting future development across teams and AI-enabled tools.
+
+About You
+
+Experience building secure, responsive and high-performing web applications.
+Hands-on experience delivering customer-facing features using TypeScript and modern front-end frameworks such as React, Vue, Svelte, etc.
+Knowledge of modern web frameworks, tools and development practices, with the ability to select and apply the right technologies for the task.
+Experience with software testing, including unit, integration and end-to-end testing.
+Understanding of web deployment, release processes and post-release monitoring.
+Strong communication and collaboration skills, with the ability to contribute to a positive, innovative and inclusive team environment.
+Ability to take features from requirements through to production with minimal supervision, and to ask for help early when needed.
+Well-developed organisational skills, with the ability to manage priorities and deliver work effectively in a fast-paced environment.
+
+Full Job Description:  50072688 SOFTWARE ENGINEER (WEB).pdf
+
+About ABC Product & Technology:
+
+The Product & Technology (P&T) division is responsible for delivering the technology and services that enable the ABC to fulfil its creative, strategic and business goals. The scope of activities and responsibilities of the P&T division range from keeping ABC programs and services on-air and on-line, to delivering on key projects, as well as assisting in setting the technology strategy and architecture for the ABC.

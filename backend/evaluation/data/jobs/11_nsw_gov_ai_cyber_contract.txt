@@ -1,0 +1,29 @@
+Build AI-powered applications and agentic workflows to automate processes and enhance cyber security operations within NSW Government.
+
+Competitive Daily Rate
+January start
+Sydney CBD | Hybrid working
+
+About the Company
+
+Our NSW Government client is investing in AI and automation to improve operational efficiency and enhance its cyber security capabilities.
+
+About the Role
+
+Working alongside cyber security specialists, you will:
+
+Build and deploy AI-powered applications and multi-agent workflows.
+Automate security reporting, analysis and operational processes.
+Develop RAG pipelines and integrate AI with enterprise systems.
+Evaluate LLMs and implement appropriate security guardrails.
+Use AI-assisted development tools to take solutions from concept to production.
+
+About You
+
+Hands-on experience with generative AI, agentic AI and automation.
+Experience with Kiro, Claude Code, Codex, Cursor or similar tools.
+Experience with Amazon Bedrock, Microsoft Foundry or comparable platforms.
+Knowledge of RAG, model evaluation and API integration.
+Working knowledge of Python.
+
+Cyber security experience is desirable but not essential. Candidates from AI, cloud, DevOps, platform engineering and automation backgrounds are encouraged to apply.

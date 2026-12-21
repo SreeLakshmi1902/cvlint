@@ -1,0 +1,55 @@
+About Triton
+
+Triton Commercial Systems is the market leader in food processing software, particularly across the meat processing industry, and we have been building it since 1984. Our flagship FUSION software platform runs production management from intake through dispatch, and our AI product, Triton OPTICS, adds a groundbreaking machine vision layer on top.
+
+From small, independently run plants to major multi-site operations owned by multinational groups, processors across Australia and New Zealand rely on our technology to run their day-to-day. These are production systems running in meat processing plants today, not demos or proof-of-concept projects.
+
+Who This Role Is For
+
+This is a graduate / early stage career role. We are looking for someone in roughly their first two years out of university who wants to learn how computer vision actually works in production, not in a notebook.
+
+The team is small and distributed, so you will not be micromanaged. You will get direct access to the Head of AI and clear direction on your first projects, and you will learn by doing real work on systems that run in plants today.
+
+Be ready for real data work. A lot of early computer vision is collecting video from sites, labelling it, and building the datasets the models learn from.
+
+What We Offer
+
+Significant industry funding behind a multi-year R&D pipeline, plus a healthy pipeline of existing projects to design and implement. The runway is real and the opportunities keep coming
+Real production systems with real users, not toy projects
+Close work with the Head of AI on detection problems that fail in plant lighting and have to hold up at line speed
+Room to take on more ownership as your skills develop, from supporting deployments to running your own
+A technology company with a 40+ year track record with an AI machine vision product making waves in the industry
+
+The Environment
+
+This is not a clean-room lab or a cloud dashboard, and part of what you will learn here is how a vision system survives the real thing. Our systems run on server and edge compute hardware mounted in processing plants. Cameras fog up. Lighting changes with the weather and the season. Line speeds vary by species. Networks go down. The device needs to keep working regardless.
+
+What You Will Do
+
+Help collect, clean, and label the video data our models learn from
+Train and evaluate detection models alongside the team. Learn why one fails, and start to develop judgement about which architecture suits which problem
+Help get models running fast on edge hardware, and see what real-time on the edge actually demands
+Join site visits to install and troubleshoot systems, and watch how a model behaves once it leaves your screen
+Grow towards owning a piece of the pipeline end to end, from data to a deployed system you keep running
+
+What We Need
+
+A degree in computer science, software engineering, data science, mathematics, mechatronics, or another technical discipline with a strong computing or maths focus
+Solid Python: you can write a script to process video frames, read from a queue, and debug it when it breaks, not just notebook cells. Plus enough maths to reason about a model: linear algebra, probability, and statistics
+You can explain why a model works or fails, not just run a training script. We care about how you think more than which tools you have used
+At least one project you built and can talk through: university, internship, or personal. We want to hear what went wrong and how you worked it out
+Willingness to travel to customer sites
+You are based in Australia with the right to work here
+
+What Gives You an Edge
+
+You have tinkered with real hardware: a Raspberry Pi or Jetson, cameras, sensors, a robot, anything physical
+You have run a model somewhere other than a notebook: a phone, an edge device, a small web service
+You build and experiment outside of class
+Any exposure to the languages around our systems: Java, C#, SQL, or TypeScript
+
+Employer questions
+
+Your application will include the following questions:
+Which of the following statements best describes your right to work in Australia?
+ 

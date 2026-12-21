@@ -1,0 +1,68 @@
+SAFEgroup Automation (SGA), with a combined team of over 180 engineers, delivers a depth of experience to our clients and provides a wide range of career opportunities for our employees. We have built a successful business around using innovative technologies to provide custom solutions for those industries such as water and wastewater, utilities, infrastructure, manufacturing, and food and beverages. We are extremely proud of our client-centric culture and providing clients with innovative solutions that make a real difference by improving production, efficiency, reliability, safety and cost savings.
+
+About the Role
+
+We are seeking an enthusiastic and self-motivated Graduate Data Analyst / Engineer to join our Analytics and Industrial Internet of Things (IIoT) teams in Newcastle or Melbourne.
+
+Reporting to the Analytics Manager, you will work within our Analytics team, helping clients make better use of their operational data through data management, analysis, reporting and visualisation.  
+
+You'll work with our cloud-based data management and analytics platforms, developing dashboards and reports, investigating data quality issues, identifying trends and helping clients gain meaningful insights into their operations.
+
+You'll also have opportunities to work alongside our IIoT team, gaining exposure to industrial connectivity, data integration, cloud technologies and software development.
+
+This is a hands-on technical role combining data analytics, software development, industrial technology, and client engagement. You'll have opportunities to develop your programming, data engineering and problem-solving skills while working alongside experienced engineers and developers on real-world projects.
+
+What We Offer You
+
+An exciting opportunity to develop your career with ongoing training and mentorship
+Exposure to innovative, industry-leading projects
+Regular team social events
+A positive, inclusive team culture
+Regular executive team exposure
+Profit Sharing Incentive Program
+Extended paid parental leave
+Modern workspace tools
+Fun workspaces including games areas
+Recruitment referral bonuses
+Novated leases
+Workplace Banking Program with exclusive discounts and benefits
+Access to Employee Assistance Program
+Flexible work options
+
+Key Responsibilities
+
+Develop reports, dashboards, and data visualisations to help clients understand their operations
+Collaborate with clients, engineers, developers to understand requirements and deliver practical solutions
+Configure, implement and support cloud-based data management, analytics and IoT platforms
+Contribute to software development and improvements to our analytics platforms
+Investigate data quality issues, reporting discrepancies and system performance
+Work with the IIoT team on data collection, integration and connectivity solutions
+Assist clients with technical enquiries, troubleshooting and platform support
+
+About You
+
+You have a degree in Data Science, Data Analytics, Information Technology, Computer Science/Engineering, Software Engineering, or related field
+Strong analytical thinking, attention to detail and problem-solving skills
+Excellent communication and interpersonal skills. A willingness to directly support clients
+Ability to engage effectively with a diverse range of internal and external stakeholders
+Ability to work both independently and as part of a team
+Experience with programming or scripting, preferably Python, through university coursework, personal projects or employment
+Foundational understanding of databases, SQL and data structures
+Familiarity with data analysis, reporting or visualisation tools
+An interest in developing practical software and data solutions
+A willingness to learn new technologies and work across different technical disciplines
+
+Desirable Experience and Skills
+
+Expertise with Excel and data analysis
+Power BI or similar visualisation tools.
+Python for data processing and automation.
+REST APIs and data integration.
+Cloud technologies and databases.
+Knowledge or experience with IoT protocols and tools such as MQTT, Angular, Node.js, Python, TypeScript, C, and DevOps pipelines.
+Familiarity with AWS, Azure or other cloud platforms for deploying and managing IoT solutions.
+Basic understanding of networking, databases, and security concepts
+
+Why Join Us
+
+At SGA, we are committed to fostering a culture that empowers our people, encourages sustainability, and promotes teamwork and work-life balance. Our Mission is to raise the bar in engineering. For the successful candidate, the position will offer the opportunity to join a dynamic team developing leading solutions in industrial automation.

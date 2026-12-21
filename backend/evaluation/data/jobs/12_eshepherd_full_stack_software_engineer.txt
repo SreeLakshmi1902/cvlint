@@ -1,0 +1,64 @@
+Love building software? Imagine seeing your work make a difference on farms around the world.
+
+At eShepherd, Gallagher's growing AgTech business, we're developing innovative technology that's transforming how farmers manage livestock. We're combining modern software engineering, connected technology and agricultural expertise to solve real-world challenges, with the backing of Gallagher's 88-year history of innovation.
+
+As our technology and global reach continue to grow, we're looking for a Full Stack Software Engineer to join our Melbourne-based team.
+
+Whether you're early in your engineering career or have a few years of commercial experience, this is an exciting opportunity to sharpen your skills, work with modern technologies and contribute to products making a genuine difference.
+
+The Opportunity
+
+You'll join a collaborative engineering team building and improving the applications that power our technology.
+
+Working across frontend and backend development, you'll contribute to new features, improve existing functionality and gain exposure to cloud-based systems.
+
+You'll have the opportunity to learn from experienced engineers, develop your technical confidence and progressively take ownership of more complex development work.
+
+This is a role where your ideas are welcomed, your development is encouraged and the software you build has a real purpose.
+
+What you'll be doing
+
+Build meaningful software: Develop and maintain features across frontend and backend applications.
+Create great user experiences: Build responsive, accessible interfaces using Angular and TypeScript.
+Develop backend services: Work with Java, Spring Boot and REST APIs to support reliable application functionality.
+Work with data: Develop SQL queries and contribute to database design and improvements.
+Explore cloud technologies: Gain hands-on experience with AWS services and cloud-based applications.
+Deliver quality code: Write automated tests, participate in code reviews and contribute to continuous improvement.
+Solve problems together: Investigate bugs, troubleshoot issues and collaborate with teammates to deliver practical solutions.
+Keep growing: Learn from experienced engineers, share ideas and build your skills across the full software development lifecycle.
+
+What you'll bring
+
+We're looking for someone with a solid foundation in software development, a genuine curiosity for technology and the motivation to keep learning.
+
+Ideally, you'll have:
+
+Some commercial experience in software development, particularly web applications.
+Experience with JavaScript or TypeScript and a modern frontend framework such as Angular, React or Vue.
+Exposure to backend development using Java, Spring Boot or a comparable technology.
+An understanding of REST APIs and relational databases.
+Familiarity with Git, testing and collaborative development practices.
+An interest in cloud technologies such as AWS.
+Good problem-solving skills and a willingness to ask questions, share ideas and learn from others.
+A relevant qualification in software engineering, computer science or equivalent practical experience.
+
+You don't need to know everything on day one.
+
+If you've worked with similar technologies and are excited about developing your skills across the full stack, we'd love to hear from you.
+
+Why join eShepherd?
+
+Competitive rewards: Attractive salary and performance-based incentives.
+Innovation with backing: Scaling AgTech business supported by Gallagher's 88-year legacy.
+Great Melbourne workplace: Modern office, excellent amenities and convenient transport.
+Career growth: Develop your expertise as we expand globally.
+Everything you need: Great technology, collaborative colleagues and wellbeing support.
+A connected culture: Team lunches, pancake breakfasts and regular opportunities to connect.
+
+Ready to build something meaningful?
+
+If you're passionate about software development, enjoy solving problems and want to grow your career while working on technology with real-world impact, we'd love to hear from you.
+
+Applications will be reviewed as they are received, and the role may be filled before the closing date.
+
+With the Christmas break approaching, our recruitment process may pause over the holiday period, with shortlisting and interviews expected to commence in the new year. Thanks for your interest and patience - we look forward to being in touch.

@@ -1,0 +1,60 @@
+ABOUT THE COMPANY
+
+Blacklight is an ambitious Australian technology company based in Melbourne, established with a clear purpose: to transform hidden activity into intelligence that enables better decisions.
+
+Initially focused on commercial real estate, we are building an AI-powered platform that challenges traditional ways of working, enhances human capability and transforms how people engage with information, identify opportunities and make decisions.
+
+Our team brings together experienced business leaders, technology specialists and industry experts who embrace AI in both our products and the way we work. As a growing startup, we operate with a lean, agile team where innovation, ownership and speed are essential. We embrace AI not only as a core part of our product, but also as an integral part of how we work. Our people have the opportunity to make a meaningful impact, take responsibility for outcomes and help shape the company's technology and future direction.
+
+Working at Blacklight, you will have the opportunity to help shape an emerging technology company, working alongside experienced professionals and gaining hands-on exposure to artificial intelligence, software engineering and real-world commercial challenges. We foster a culture of curiosity, collaboration, innovation, ownership and continuous learning.
+
+YOUR RESPONSIBILITIES
+
+As an AI-Native Software Engineer at Blacklight, you will:
+
+Design, develop and maintain full-stack applications using modern cloud technologies.
+Build and integrate AI-powered capabilities using large language models, APIs, tool calling and Model Context Protocol (MCP).
+Use AI coding assistants throughout the development lifecycle to accelerate delivery while maintaining high standards of code quality.
+Translate business requirements into well-designed, secure, reliable and maintainable software solutions.
+Develop, deploy and operate containerised applications on Google Cloud Platform.
+Contribute to infrastructure automation, CI/CD pipelines and deployment processes using modern DevOps practices.
+Define acceptance criteria, develop automated tests and critically review both human-written and AI-generated code.
+Take ownership of solutions from initial design through implementation, deployment and ongoing operation.
+Collaborate with the team on architectural decisions, challenge assumptions constructively and contribute to continuous improvement in engineering practices.
+Explore emerging AI technologies and development approaches, evaluating their practical value and incorporating them where appropriate.
+
+WHAT YOU BRING
+
+Essential skills:
+
+A degree in Computer Science, Software Engineering or a related discipline, or equivalent demonstrated practical skills.
+Personal, University or commercial software projects especially using React, Next.js, TypeScript or Python.
+A sound understanding of software development fundamentals, including programming, debugging, testing and basic software design principles.
+Practical experience with one or more modern programming languages or frameworks.
+Familiarity with web application development, APIs and version control using Git.
+Experience using AI coding assistants to help develop software, with the ability to understand, explain and critically review the code they produce.
+An interest in artificial intelligence and how large language models can be integrated into software applications.
+Strong problem-solving skills and an ability to break complex problems into manageable tasks.
+Good communication skills, curiosity and a willingness to learn from feedback and collaborate with others.
+A proactive attitude, a sense of ownership and enthusiasm for building useful, high-quality software.
+
+Highly regarded:
+
+Experience experimenting with LLM APIs, tool calling, Model Context Protocol (MCP) or AI agents.
+Familiarity with cloud platforms such as Google Cloud Platform (GCP) or AWS.
+Exposure to Docker, containerised applications and CI/CD pipelines.
+Familiarity with infrastructure as code, including Terraform or OpenTofu.
+Experience with Retrieval-Augmented Generation (RAG), vector databases or semantic search.
+An understanding of secure software development, automated testing and software engineering best practices.
+Contributions to open-source projects, personal applications or other software developed outside formal education or employment.
+
+HOW TO APPLY
+
+If this sounds like the right opportunity for you, we'd love to hear from you. Come and join us!
+
+Please note:
+
+Applications will only be considered from candidates who are currently Australian citizens or permanent residents.
+Only successful applicants will be contacted.
+No agencies please.
+

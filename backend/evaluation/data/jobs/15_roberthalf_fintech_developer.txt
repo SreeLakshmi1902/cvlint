@@ -1,0 +1,27 @@
+The Company
+
+Robert Half is partnering with a growing Australian financial services business with a start-up mindset. They're deliberately doing things differently in a traditional industry, with a focus on simplicity, transparency and using data and technology well.
+
+The team is small and ambitious, and the business is growing quickly. You'll have a real voice, a lot of autonomy, and long-term career opportunities as the company scales.
+
+The Role
+
+This will be the business's first in-house development hire, so it's a great chance to make the role your own. Much of the foundational internal tooling and web presence has already been built and now you will take ownership of it to refine, streamline and polish it, ensuring it's ready to scale. The role is varied, hands-on and AI-first. You'll work closely with the founders and be encouraged to use AI tools and agents in your everyday work.
+
+The role offers real flexibility on where and how you work, ensuring you have a set up in which you can thrive.
+
+Responsibilities:
+
+Take ownership of existing systems, tools and websites, and improve, streamline and finalise them for scale
+Build and maintain new features and tools to support the business as it grows
+Work with AI-generated code, AI coding tools and agents
+Help put development structure, processes and best practices in place as the team grows
+Work closely with the founders to turn business needs into practical technical solutions
+
+Requirements:
+
+A few years of commercial development experience (no specific tech stack requirement)
+Hands-on experience with AI tools and a genuine interest in AI-assisted development
+Comfortable working in an unstructured start-up environment, and keen to help build structure rather than wait for it
+Ambitious, curious and eager to learn, with a strong sense of ownership
+Experience in fintech or with financial data is beneficial

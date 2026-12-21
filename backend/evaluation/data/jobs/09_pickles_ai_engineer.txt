@@ -1,0 +1,54 @@
+Pickles | Sydney, NSW | Permanent Full-Time | Hybrid 
+
+About Us
+
+Pickles is Australia's leading asset remarketing business, specialising in motor vehicles, industrial equipment, salvage, mining, oil and gas, and agriculture.
+
+We connect buyers and sellers through trusted marketplaces, combining industry expertise with technology to deliver better outcomes for our customers.
+
+As we continue to invest in AI and digital innovation, we're looking for talented people to help us build smarter solutions and improve the way we work.
+
+The Role
+
+We're looking for an AI Engineer to join our growing AI team and help design, develop and deliver innovative AI-powered software solutions.
+
+Working with our AI, data and technology teams, you'll translate business requirements into practical applications, from initial concept and development through to deployment and ongoing optimisation.
+
+Your key responsibilities will include:
+
+Analyse business and system requirements to identify technical limitations, evaluate opportunities for AI solutions and develop software specifications.
+Design, develop and maintain AI applications, machine learning models, software code and data pipelines that meet technical, operational and quality requirements.
+Test, troubleshoot and optimise software and AI solutions, resolving defects and addressing performance, reliability, data integrity and security risks.
+Deploy, monitor and continuously improve applications through automated testing, CI/CD pipelines, operational performance analysis and secure development practices.
+Research and evaluate emerging technologies, recommend software improvements and maintain technical documentation, development tools and operational procedures.
+
+What We Are Looking For
+
+You'll bring strong technical expertise, analytical thinking and a practical approach to developing AI solutions that deliver meaningful business outcomes.
+
+Ideally, you'll have:
+
+Strong Python programming experience, including data processing libraries such as Pandas, and proficiency in SQL.
+Experience in software development, AI or machine learning, including data engineering, application development and model deployment.
+Knowledge of software testing, debugging, version control (Git), CI/CD pipelines and secure development practices.
+Exposure to cloud technologies, containerisation tools such as Docker or Kubernetes, and application performance monitoring would be advantageous.
+Strong analytical, problem-solving and communication skills, with the ability to translate business requirements into technical solutions.
+A relevant qualification in computer science, software engineering, data science or a related discipline, or equivalent practical experience.
+
+Remuneration
+
+Salary: $79,423 per annum, plus superannuation, subject to market-rate verification.
+Employment: Permanent, full-time.
+Location: Sydney, NSW.
+Work arrangement: Hybrid, with one day in the office and four days working from home.
+
+Why Join Pickles?
+
+Along with the opportunity to work on emerging AI technologies and make a genuine business impact, you'll enjoy:
+
+Up to five extra days of leave each year and ability to earn an annual bonus after a qualifying period
+Cash vouchers and formal recognition awards
+Study assistance to support relevant courses or qualifications with robust career pathways available
+Paid parental leave for primary and secondary carers
+Bonus for referring talented people who join and succeed at Pickles
+Access to the employee assistance program for you and your family

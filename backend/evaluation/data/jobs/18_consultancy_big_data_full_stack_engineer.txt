@@ -1,0 +1,28 @@
+Big Data focus
+Full stack development role
+Combine your love of Big Data, Development and AI tools
+
+We are working with a global consultancy doing amazing work with big data that needs 3 Big Data Engineers with full stack development experience.
+  
+In this role you will be working with a key client to create big data solutions as a Full Stack Developer utilising cutting edge AI development tools.
+  
+Blending your application development skills with large scale data engineering you will be involved in
+  
+Creating highly scalable big data solutions
+Developing modern full stack applications
+Building / integrating APIs across applications and data pipelines
+Utilise AI development tools in your development
+Drive technical and performance improvements
+  
+We are keen to speak with Full Stack Application and Data Engineers that have:
+  
+Big data tech - Spark / PySpark, Flink, Hadoop or Apache Beam
+End to end full stack application development
+Front end - React, Angular, Vue.js or similar
+Back end - Python, Java, Node.js or similar
+AI coding tools - coding, testing etc
+LLM, Retrieval-Augmented Generation (RAG) and related systems
+  
+In short you will have the skills to create the big data solutions that clients need and the applications to provide a wholistic solution.
+  
+On offer the successful candidates are permanent roles based in Sydney with a salary package around $180,000 per year.

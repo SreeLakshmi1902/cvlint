@@ -1,0 +1,54 @@
+About the team
+
+Our Technology team is the backbone of the business, building and maintaining the information technology infrastructure that support Coles Group. As a part of the Technology team, you get the opportunity to work through complex, challenging, meaningful problems using large data sets and new technologies to expand your skills and experience.
+
+About the role
+
+As an AI Engineer in Coles' AI Commerce team, you'll help build the AI agent in the Coles website and apps that helps customers find products, build their basket, manage orders and sort out issues.
+
+You'll contribute to building features of the agent, from design through to production, working alongside senior engineers and the Technical Lead. This is a hands-on role. You'll work AI-first, using agentic development tools to ship high-quality work at pace. You'll work closely with other engineers (FE & BE), architects, product managers and designers to make sure what we build balances UX, quality and safety.
+
+If you want to build a production AI agent used by customers across the nation, with the scale and backing of a major retailer behind you, this is that role.
+
+Key responsibilities will include:
+
+Build and ship features of the AI Commerce Agent with senior engineers, product and design, from design through to release
+Take ownership of your work: scope your tasks, deliver them well and raise risks early
+Use agentic development tools to ship high-quality production code at pace
+Build and run evals (offline evals, LLM-as-judge, tracing) that measure the quality of what you build
+Help improve the accuracy, latency, cost and reliability of the agent
+Build in security and Responsible AI from the start
+Contribute to code reviews and the team's engineering practices
+Stay across developments in agentic AI and share what's useful with the team
+
+About you and your skills
+
+We're looking for a talented, driven engineer who wants to grow fast. You've built AI systems with LLMs, ideally in production. You take ownership of your work, learn quickly, ask good questions and back your views with evidence. You work well in a team and want to learn from senior engineers on a product used across the nation.
+
+You'll bring:
+
+2-3 years of experience, including hands-on time building with LLMs and agentic AI
+Strong Python. TypeScript and .NET are a plus
+AI-first ways of working. Agentic coding tools are core to how you build, and you know how to use them without compromising quality
+Hands-on experience with agent design: tool use, orchestration, RAG, guardrails, MCP
+A solid grasp of evaluation and why it matters for AI systems
+Production engineering fundamentals: APIs, containers, CI/CD. Experience with Azure (AKS, CosmosDB, AI Foundry) is a plus
+Clear communication and a collaborative approach
+Pragmatism. You apply the 80/20 rule and know when good enough is right for now and when quality is non-negotiable
+
+What will make you stand out:
+
+Experience shipping an LLM or agentic system to real users in production
+A visible footprint in the AI engineering community, such as open source, papers, talks or technical writing
+Experience in e-commerce, search, recommendations or conversational commerce
+Show us what you've built. Links to GitHub, shipped products or your writing are welcome with your application.
+
+What's in it for you?
+
+Flexible working options: We know that work is only one part of your life, so we actively encourage a positive work-life balance and provide hybrid working options to help you achieve it.
+Office perks: Take advantage of our gym facility and fitness classes, free parking, BBQ area, mini-Coles supermarket, fooderie hub where you can sample new products before they hit the shelves, school holiday program and so much more when you come in.
+Discounts: Eligible team members receive 5% discount all year round on your Supermarket and Liquor online and in-store purchases. We also offer additional periods of double discount (10%) at various times throughout the year. As well as hotdeals exclusive to team members that translate into additional savings.
+Reward through recognition: Give and receive recognition, linked to our Coles values, through our digital recognition platform 'mythanks'. You can accumulate points to redeem in the online shop for exciting gifts and electronic gift cards from an extensive range of retailers.
+Opportunities for learning and development: No matter where you start within our diverse business, you'll have experiences, exposure, and education to satisfy you. Discover and explore a variety of career development programs and job-specific training.
+Paid parental leave: We understand how important your life outside work is and offer permanent team members paid parental leave to support you in balancing work and family.
+Investment in your future: Our annual team member share plan offer allows eligible team members to make regular pre-tax salary sacrifice deductions to purchase Coles Group shares.

@@ -1,0 +1,28 @@
+About Us
+
+Veris is a market leading national survey, spatial and planning business. With over 400 professionals working across Australia Veris combines innovative technologies with some of Australia's best spatial experience to deliver an integrated approach to the full project life cycle, from initial planning and feasibility through to construction and beyond.
+
+The Opportunity
+
+Veris are seeking a motivated Junior Software Engineer to join our Application Development team based in Melbourne. In this role you will develop, maintain and support web and mobile applications across the front end, back-end APIs, databases and cloud environments. You will also:
+
+Develop and maintain accessible front-end features for web and mobile applications
+Build and maintain back-end services and APIs. Implement business rules, input validation, authentication and authorisation using established patterns
+Develop and maintain database schemas, queries and migrations
+Support cloud application deployments, configuration, access management and release processes using CI/CD pipelines.
+Provide Level 2 and 3 support, troubleshoot issues, manage Jira tickets and escalate incidents as required.
+Develop automated tests, participate in code reviews and collaborate with teams to deliver enhancements and fixes.
+Support system health checks, maintenance and improvements to reliability, security and performance.
+Maintain technical documentation and support onboarding and application handovers.
+Participate in client meetings, conduct technical investigations and share findings and recommendations.
+  
+Salary range: $75,000 - $85,000
+  
+About You
+
+To be successful in this role you will be able to demonstrate:
+
+A bachelor's degree in computer science, Software Engineering or a related discipline, with a master's degree highly regarded.
+Minimum of 2 years' experience in a similar role
+An understanding of front-end and back-end development, APIs, databases and cloud technologies.
+Strong problem-solving skills, attention to detail and a willingness to learn and collaborate with others.

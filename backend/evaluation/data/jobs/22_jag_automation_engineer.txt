@@ -1,0 +1,69 @@
+Full job description
+
+About the company
+
+JAG Process Solutions Pty Ltd (JAG PS) is a unique process automation solutions company, that has been at the forefront of innovation and technology in Europe, with a growing foothold in the Australian market.
+
+Summary
+
+As part of our Engineering Team, your main responsibility will be to ensure to deliver technical expertise in project support, for our major customer within the pharmaceutical industry.
+
+Duties and responsibilities
+
+Implementing Process Automation, including SCADA and MES solutions.
+Development and maintenance of PLC programs and automation systems.
+PLC, HMI, and SCADA programming, and development across a variety of platforms.
+Continuously improve PLC programs for optimal productivity.
+Error diagnostic and troubleshooting hardware and software issues.
+Monitoring of JAG automation systems ensuring compliant execution of all lifecycle activities including documentation, implementation, and testing.
+Technical review/approval of system lifecycle documentation for JAG hardware and software and other proprietary control systems, such as Siemens PCS7.
+Participate in expansion projects including: Identify, design, document and implement changes to our Software portfolio.
+Conduct plant user training where required.
+Supports Operations with the need for occasional out of hours technical support, joining the on-call-support roster for 1st and 2nd level support.
+Willingness to participate in on-call support roster is preferred.
+Actively promote a safety culture, ensuring all HSE responsibilities are fulfilled.
+Maintain and promote a cGMP compliant culture, ensure the highest standards are applied within the area of responsibility.
+
+Your Profile
+
+Degree in Engineering/Automation is preferred. Computer Science degree accepted.
+Ideally experience within the Automation industry, and experience in the pharmaceutical or other highly regulated industry.
+Demonstrated experience with Siemens WinCC/PCS7 SCADA platform is required.
+Proficiency in Siemens S7/TIA Portal PLC programming is essential.
+Mandatory requirement for previous pharmaceutical or GxP experience is essential for this role.
+Minimum of 1.5 years of automation industry experience required.
+Previous exposure to GxP highly regarded.
+Knowledge in the development and testing of Automated systems.
+Capabilities trouble shooting automated systems and resolving technical issues independently.
+PCS integration with IT networks and infrastructure is preferred.
+Strong communication skills with customers, design teams, contractors, and management.
+Action oriented skills: Independent learner and ability to learn on the fly.
+Good problem solving, technical learning, time management and prioritizing skills.
+Thriving in a team environment.
+Ideally full work rights in Australia.
+
+Reasons to join the team at JAG
+
+Extensive In-House Training: Benefit from comprehensive training provided by our exceptional engineering team.
+Unique Project Opportunities: Work on distinctive projects, offering unparalleled experiences not found elsewhere in Australia.
+Career Progression: Enjoy the prospect of advancing your career with a leading organization in its field.
+Cutting-Edge Technologies: Contribute to projects involving state-of-the-art technologies, implementing a modern and unique automation concept within a prestigious pharmaceutical firm.
+Innovation-Driven Culture: Be a part of a company that fosters a culture of innovation through collaboration, individual contributions, and passion.
+Valued Contribution: Recognize that our people are the driving force behind our success, making a meaningful impact on our business every day.
+Employee Care: Experience a workplace where we care for our people just as much as we expect them to care for our customers, with access to an Employee Assistance Program.
+Working from Home Option: Embrace a flexible work environment with the opportunity to work remotely three out of five days, promoting a healthy work-life balance and fostering professional growth within our innovative team.
+
+This is a unique opportunity working for a leading automation company in its field. We have a wonderful team culture and look forward bringing the right person on board.
+
+We recognize the value of your skills and experience. We offer a competitive salary , depending on your profile and experience, plus statutory Superannuation. You will be paid additionally for any time exceeding the contractual full-time hours and for after-hours work (loading's). Discretionary bonus payments are based on company and individual performance.
+
+Does this opportunity sound intriguing? Submit your application here, ideally including Cover Letter and CV.
+
+Applications open: 04 December 2026
+Applications close: 03 January 2027
+
+We recognize the value of your skills and experience. We offer a competitive salary ranging from $70,000 to $90,000 p.a., depending on your profile and experience, plus statutory Superannuation. You will be paid additionally for any time exceeding the contractual full-time hours and for after-hours work (loading's). Discretionary bonus payments are based on company and individual performance.
+
+Pay: $70,000.00 - $90,000.00 per year
+
+Work Location: Hybrid remote in Brunswick VIC 3056

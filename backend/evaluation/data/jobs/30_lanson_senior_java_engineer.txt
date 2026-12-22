@@ -1,0 +1,50 @@
+Multiple contract opportunities are available for experienced Senior Java Engineers to join a major Australian enterprise embarking on a significant technology transformation.
+
+We're looking for strong, hands-on software engineers with experience designing and developing Java/Spring Boot APIs and integrating complex enterprise systems.
+
+You'll be joining an established engineering environment working on the development of a modern, cloud-based technology platform.
+
+These are newly released opportunities offering the chance to contribute to a major transformation from its early stages.
+
+The Opportunity
+
+You'll work as part of an experienced engineering team responsible for designing, developing and delivering APIs, microservices and integration services connecting multiple enterprise applications.
+
+We're particularly interested in engineers who can take ownership of their development work, solve complex technical problems and deliver reliable, production-ready solutions.
+
+Key Responsibilities
+Design, develop and maintain REST APIs and microservices using Java and Spring Boot.
+Build integration services connecting internal platforms and external systems.
+Take ownership of API development from technical design through implementation, testing and deployment.
+Develop scalable, secure and maintainable cloud-based applications.
+Implement automated unit and integration testing.
+Troubleshoot complex application and integration issues.
+Participate in technical design discussions, code reviews and continuous improvement initiatives.
+Work with engineering teams to deliver reliable solutions in a modern Agile environment.
+Leverage AI-assisted development tools to improve engineering productivity and code quality.
+What We're Looking For
+
+Essential experience:
+Strong commercial experience developing applications using Java and Spring Boot.
+Proven experience designing and developing REST APIs and microservices.
+Experience integrating enterprise applications and third-party systems.
+Strong understanding of software engineering principles and design patterns.
+Experience with automated testing, including tools such as JUnit and Mockito.
+Exposure to cloud platforms and modern CI/CD practices.
+GitHub Copilot, Claude Code or other AI-assisted development tools
+Strong problem-solving skills and the ability to work independently.
+Highly regarded:
+AWS cloud development experience.
+Kafka or other event-driven messaging technologies.
+Docker, Kubernetes and containerised application development.
+API security, including OAuth2 and JWT.
+Experience delivering complex enterprise transformation programs.
+Why Consider These Opportunities
+Work on a significant enterprise technology transformation.
+Modern Java/Spring Boot and cloud engineering environment.
+Opportunity to deliver new APIs and integration services.
+Collaborate with experienced technical leads and engineering teams.
+Exposure to modern AI-assisted software development practices.
+Location: Brisbane
+Engagement: 6 months contract (potential extension) $900 - $1000 p/d.
+For a confidential discussion, please apply or contact Matt Kirk at Lanson Partners.

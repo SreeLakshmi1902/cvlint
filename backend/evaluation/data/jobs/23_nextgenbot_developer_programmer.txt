@@ -1,0 +1,53 @@
+Full job description
+
+About Nextgen Bot
+
+Nextgen Bot develops software and business process automation solutions for accounting and professional services firms. Our applications support taxation workflows, document processing, identity verification and integration with accounting and practice management platforms.
+
+About the Role
+
+We are seeking a Developer Programmer to develop, test, maintain and improve our software applications and automation solutions. You will work with business stakeholders and the technical team to interpret requirements, prepare technical specifications and develop secure, reliable applications that improve business processes.
+
+Key Responsibilities
+
+Build and maintain integrations with accounting, taxation, document management and practice management systems using APIs and other supported methods.
+Develop automated processes for retrieving, validating, processing and transferring documents and data between systems.
+Test, debug, diagnose and correct software faults to ensure applications meet functional, performance and quality requirements.
+Develop and maintain automated tests, support user acceptance testing and resolve issues.
+Manage version control and support software builds, deployment automation, application releases and continuous delivery.
+Prepare and maintain technical documentation, user instructions and operational procedures.
+Monitor application performance and operational metrics, investigate failures and improve reliability and processing efficiency.
+Implement secure coding practices, access controls, credential management and data protection measures.
+Review application logs, investigate anomalies and address risks to software security, performance and data integrity.
+Provide technical advice and development estimates for proposed features, integrations, software purchases and upgrades.
+
+Tools to use
+
+JavaScript, PHP, Microsoft Power Automate and UiPath.
+REST APIs, JSON and API testing tools for connecting with accounting, taxation, document management and practice management platforms.
+SQL, relational databases and tools for extracting, validating and transferring data and documents.
+Git, automated testing frameworks and CI/CD tools for managing code changes, builds and releases.
+AWS, application logging and monitoring tools, and tools for managing access controls and credentials.
+
+Qualifications and Experience
+
+A bachelor's degree in Computer Science, Information Technology, Software Engineering or a related field, or equivalent relevant experience.
+At least one year of relevant experience in software development and application programming.
+Demonstrated experience developing, testing, debugging and maintaining software applications.
+Proficiency in JavaScript and PHP.
+Experience working with APIs, relational databases and third-party system integrations.
+Experience using version control, automated testing and software deployment tools.
+Understanding of secure software development and how to handle confidential business information.
+Strong analytical, problem-solving and technical documentation skills.
+Ability to communicate effectively with technical and non-technical stakeholders and manage development priorities.
+
+Desirable Experience
+
+Developing business process automation or robotic process automation solutions.
+Integrating with accounting, taxation or practice management platforms.
+Developing, deploying and monitoring cloud applications.
+Building document processing and data validation workflows.
+
+Pay: $90,000.00 - $110,000.00 per year
+
+Work Location: In person

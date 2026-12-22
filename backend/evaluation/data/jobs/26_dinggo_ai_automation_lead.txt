@@ -1,0 +1,115 @@
+Full job description
+
+About DingGo
+
+DingGo is a growing Australian technology-enabled business focused on improving accident management processes through innovative digital solutions.
+
+We are seeking a hands-on AI Automation Lead to support the development and implementation of AI-powered solutions, workflow automation and digital product improvements across the business.
+
+This role combines AI development, technical project coordination, product design and quality assurance. Working closely with the Head of Data, Lead Machine Learning Engineer, senior developers and cross-functional teams, the successful candidate will help translate business needs into practical technology solutions.
+
+The position offers an opportunity to contribute to a range of technical and operational initiatives within a collaborative startup environment.
+
+Key ResponsibilitiesAI Infrastructure & Automation
+
+Collaborate with the Head of Data and Lead Machine Learning Engineer to design, develop and implement AI-powered systems, automation workflows and supporting technical infrastructure.
+Build, test and maintain AI solutions using large language models (LLMs), APIs, Python and relevant cloud technologies.
+Assist with the development of complex AI workflows, integrations and intelligent automation solutions.
+Research emerging AI technologies and propose practical applications to improve operational efficiency.
+Support the implementation, monitoring, troubleshooting and continuous improvement of approved AI solutions.
+
+Product & Project Management
+
+Coordinate AI, automation and software development projects from requirements gathering through testing and deployment.
+Work with internal stakeholders to understand business requirements and identify opportunities for product and process improvements.
+Design and propose new application pages, user interfaces and workflow enhancements.
+Translate business requirements into Jira tickets, user stories, development tasks and acceptance criteria.
+Coordinate development activities, monitor progress and support the delivery of agreed project milestones.
+Prepare recommendations for feature priorities and proposed solutions for review by senior management.
+
+Development Coordination & Quality Assurance
+
+Coordinate with developers to communicate requirements, clarify tasks and monitor development progress.
+Conduct functional testing and user acceptance testing of new features, integrations and software improvements.
+Identify, reproduce, document and track software defects and usability issues.
+Communicate testing outcomes and coordinate bug fixes and improvements with developers.
+Verify that completed features meet agreed business requirements and acceptance criteria.
+Collaborate with senior developers responsible for code reviews and technical approvals.
+
+Cross-Functional Collaboration & AI Adoption
+
+Work closely with the Head of Data, Lead Machine Learning Engineer, Product, Engineering and Operations teams to support AI and automation initiatives.
+Present proposed solutions, prototypes, project updates and recommendations to relevant stakeholders.
+Support the rollout and adoption of approved AI tools and automation solutions.
+Prepare technical documentation, user guides and training materials.
+Assist employees with understanding and effectively using AI-powered tools.
+Monitor implemented solutions and recommend improvements based on operational feedback and performance.
+
+Essential Qualifications & Experience
+
+A bachelor's degree in Information Technology, Computer Science, Artificial Intelligence, Software Engineering or a closely related discipline, or an equivalent relevant qualification.
+At least 1 year of relevant professional experience in AI development, software development, workflow automation, technical project coordination or a related field.
+Practical experience developing, implementing or supporting AI-powered applications or automation solutions.
+Working knowledge of Python, SQL, APIs and software integration concepts.
+Familiarity with large language models, AI APIs, prompt engineering or related AI technologies.
+Experience working with software development teams and coordinating technical tasks or project deliverables.
+Understanding of software testing, defect reporting and quality assurance processes.
+Ability to translate business requirements into clear technical or product development tasks.
+Strong analytical, problem-solving, communication and organisational skills.
+Ability to work collaboratively with technical and non-technical stakeholders.
+
+Desirable Skills & Experience
+
+Experience with retrieval-augmented generation (RAG), AI agents or document-processing solutions.
+Familiarity with AWS or other cloud platforms.
+Experience with workflow automation tools such as n8n, Make, Zapier or Power Automate.
+Experience using Jira or similar project management and issue-tracking platforms.
+Familiarity with user interface design, wireframing or product prototyping.
+Experience working in a startup or fast-paced technology environment.
+Exposure to insurance, automotive technology, claims management or operational process improvement.
+
+What We Offer
+
+Opportunities to work on practical AI and automation projects with measurable business impact.
+Collaboration with experienced technical professionals and business leaders.
+Exposure to AI infrastructure, software development, product delivery and operational innovation.
+Opportunities for professional development and expanding technical responsibilities.
+A collaborative environment within a growing Australian business.
+
+How to Apply
+
+Please submit your resume and a brief overview of your relevant experience in AI, automation, software development or technical project delivery.
+
+Candidates are encouraged to provide examples of projects they have contributed to, including their responsibilities, technologies used and outcomes achieved.
+
+Applications will be assessed against the qualifications, experience, skills and requirements of the position.
+
+Job Type: Full-time
+
+Pay: $75,000.00 - $85,000.00 per year
+
+Benefits:
+
+Free drinks
+Free food
+Gym membership
+Work from home
+
+Ability to commute/relocate:
+
+Rhodes NSW 2138: Reliably commute or planning to relocate before starting work (Preferred)
+
+Application Question(s):
+
+How many years' experience do you have as an AI Product Manager?
+
+Experience:
+
+Jira: 1 year (Preferred)
+
+Work Authorisation:
+
+Australia (Preferred)
+
+Work Location: In person
+

@@ -1,0 +1,32 @@
+Full job description
+
+Build Your Career in Cloud at Forwood - Join Us as a Junior DevOps Engineer
+
+Forwood is a global organisation made up of passionate, values-driven professionals with a laser focus on fatality prevention. We have created a robust SaaS-based Critical Risk Management system that has been implemented in some of the largest high-risk operations in the world. Together with the people who work in those locations, it has delivered profound results.
+
+We're looking for a Junior DevOps Engineer based in Australia to join our engineering team, reporting to the Engineering Delivery Manager. This is an entry-level role where you'll learn to build, run and secure the AWS platform behind our system. You'll start with routine requests and supervised changes, and take on more as your skills grow.
+
+What you'll be doing
+
+Work through DevOps support requests during business hours, starting with routine ones.
+Run environment operations with supervision, including environment refreshes, database dumps and restores, and data syncs.
+Help troubleshoot build and deployment pipelines, and improve our CI/CD pipelines in Bitbucket Pipelines.
+Make small infrastructure changes in Terraform and CloudFormation, reviewed by a senior engineer.
+Respond to CloudWatch alerts and application errors, and assist with incident response.
+Work with our security team to fix findings from vulnerability and container scanning.
+Write and update runbooks for the tasks you learn.
+
+What we're looking for
+
+Demonstrated self-directed learning in technology, such as personal projects, a home lab, courses or open source contributions.
+An IT, computer science or cyber security qualification (degree, TAFE or bootcamp).
+Basic Linux command line skills.
+Basic scripting in any language (Python or Bash preferred).
+An understanding of basic networking concepts (IP, DNS, HTTP).
+A careful, methodical approach: you follow procedures, check your work and document what you did.
+Clear communication skills, and the confidence to ask for help and raise problems early.
+No industry experience required. AWS Cloud Practitioner, a Git portfolio, exposure to Docker or Terraform, or help desk experience are all desirable.
+
+This role gives you the opportunity to start a career in cloud and DevOps, learning hands-on while helping keep a platform that protects people in high-risk operations running safely and securely. You'll work in a remote environment alongside experienced professionals across the globe, gaining exposure to how a global SaaS platform is built and run.
+
+If you're curious, love learning new technology and enjoy working out how things work, we'd love to hear from you.

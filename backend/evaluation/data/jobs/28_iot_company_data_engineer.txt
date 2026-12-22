@@ -1,0 +1,42 @@
+Overview
+Our client is an innovative Australian technology company with a global presence, combining IoT, data intelligence and emerging technologies to solve real-world challenges.
+
+This is an exciting opportunity to join a growing technology team where you'll work on innovative projects, have genuine ownership of your work and develop your technical capabilities alongside experienced professionals.
+
+About the role
+You will play a key role in shaping the organisation's evolving data capability, building scalable data infrastructure and transforming complex datasets into meaningful business intelligence.
+
+This is a hands-on engineering role offering exposure to modern technologies, complex data challenges and emerging AI capabilities, with genuine opportunities to grow as the business expands.
+
+Key responsibilities
+Design, develop and maintain scalable ETL/ELT pipelines and data integrations.
+
+Build dimensional data models and trusted datasets for reporting and analytics.
+
+Improve data quality, reliability, security and performance.
+
+Enable automated reporting and reduce manual processes.
+
+Collaborate across the business to deliver innovative, commercially focused data solutions.
+
+Skills and experience
+4-8 years of data engineering or data platform development experience.
+
+Strong SQL and Python skills.
+
+Experience with ETL/ELT, API integrations, data warehousing and dimensional modelling.
+
+Experience with cloud data platforms, ideally Snowflake and dbt or equivalent.
+
+Exposure to Power BI, data orchestration tools, IoT or telemetry data is highly regarded.
+
+A curious mindset, strong problem-solving skills and a genuine desire to learn.
+
+Benefits
+Work on exciting technology projects with real-world impact.
+
+Genuine opportunities for professional growth and career progression.
+
+Join a collaborative team where your ideas and contributions are valued.
+
+Permanent, full-time, office-based opportunity in Brisbane's inner north.

@@ -1,0 +1,54 @@
+Full job description
+
+We're on a mission to be a Force For Good, through our People, Products and Purpose at Nuix. This extends to our People. We're fiercely passionate, love working at pace, thrive in ambiguity, live, and breathe outside of the box, and above all are good humans. We're determined to make a positive difference in the world, whether through our solutions which help the top companies, governments and agencies find the truth and combat illegal activities, or through our people who care about contributing and giving back both within, and outside, of Nuix. We are a Force For Good. We're selective about who comes on board, and you should be too. But if the above sounds like a match, get in touch today and get ready for the possibility of starting a once-in-a-career journey.
+
+Role Overview:
+
+Join our new Sydney AI engineering team, building and maintaining Enrich - our AI data-enrichment product that finds, identifies and codifies data in unstructured documents - and contributing to new AI and agentic capability in the Nuix Neo platform. You'll work across a modern stack (Java, Python, React/TypeScript/MUI) in a cross-timezone team, with plenty of room to grow.
+
+As a Software Engineer you take ownership of user stories end-to-end, write well-tested and well-styled code, and are increasingly active in the wider engineering conversation - backlog grooming, CI/CD, and customer-facing context. You'll also see how the team designs, tests and ships AI features in a real product.
+
+Our products ship as SaaS and on-premises, so you'll build software that runs in customer-managed environments as well as in the cloud.
+
+Location:
+
+This position will be based in our Sydney office. The candidate is required to attend the office a minimum of 3 days per week but may voluntarily elect to work either remotely or from the Sydney office for the remaining 2 days of the week.
+
+Key Responsibilities
+
+Deliver user stories end-to-end with high quality and minimal rework.
+Ensure code styling and design patterns are followed; include meaningful unit tests, with all code covered by the appropriate level of testing.
+Apply basic security concepts in the code you write and follow secure-coding practices.
+Investigate and fix build/test issues in the CI/CD pipeline.
+Actively participate in backlog grooming and planning, providing reasonable estimates.
+Share knowledge with the team and contribute to the wiki; support onboarding of newer team members.
+Grow your understanding of the broader system, including our model-backed and AI components.
+
+Skills, Knowledge and Expertise
+
+A degree in Computer Science, Engineering or a related field, or equivalent experience.
+Minimum 3+ years of commercial software engineering experience.
+Working proficiency in Java and Spring Boot, and a willingness to become full-stack.
+A solid grasp of testing practices, version control and CI/CD fundamentals.
+A basic understanding of secure coding concepts.
+Curiosity about AI, NLP or document intelligence. You don't need to have built AI features, but you should want to, and you should be comfortable using AI tools in your own work and checking what they produce.
+You read and understand the code that AI produces. You don't merge anything you can't explain, and you take responsibility for it as if you'd written it yourself.
+Clear communication, a proactive and collaborative approach, and openness to feedback.
+
+Desired Expertise:
+
+You've evaluated LLM or agent output: measuring accuracy, groundedness, false positives and regressions, not just trying it by eye.
+Exposure to RAG, LLM-backed features or machine learning in a product.
+Python, and search experience (Elasticsearch, OpenSearch or Lucene).
+Kafka or other event-driven experience.
+Docker, Kubernetes, AWS and Jenkins.
+
+Bit about our culture fit...
+
+Like understanding how a whole system works, and are curious about the data and the customers behind it.
+We want people who ask questions, challenge approaches and own the outcome.
+Takes feedback well, honest and kind.
+Are happy to say "I don't know yet" and then find out.
+Care about doing the work properly, and about the people who rely on it.
+Want to learn about AI and document intelligence, and want to build real things with it.
+Work well with others and share what you know.

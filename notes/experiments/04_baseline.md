@@ -139,3 +139,6 @@ Runs: eval_20261219_190452 (1+2), eval_20261219_200032 (1+2+3)
 - Soft-skill requirements don't retrieve activity bullets (possible fix: query expansion).
 - certifications_2 to _4 have no context (not linked to the ML Specialization).
 - GitHub still cited via Copilot bullets.
+
+
+Resume header (location, work rights) is not chunked, so work-rights requirements can't be judged by cvlint (found labelling job 22).

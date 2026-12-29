@@ -1,4 +1,3 @@
-
 # Labelling rules
 
 Rules for writing evaluation labels (answer keys). Apply to all postings.
@@ -31,3 +30,6 @@ Rules for writing evaluation labels (answer keys). Apply to all postings.
 
 - The 10 held-out postings are labelled from scratch, without draft_label.
 - cvlint is not run on them until the final evaluation.
+
+In a list bullet, each named language or tool (Python, SQL, PHP) is its own row; general
+practices or concepts (testing, APIs, integration, CI/CD) stay together in one row.

@@ -33,3 +33,15 @@ Rules for writing evaluation labels (answer keys). Apply to all postings.
 
 In a list bullet, each named language or tool (Python, SQL, PHP) is its own row; general
 practices or concepts (testing, APIs, integration, CI/CD) stay together in one row.
+
+## Verdict consistency (from held-out labelling)
+
+- Weak or indirect evidence -> partial, not missing.
+- "Or" rows are met if any one option is shown; "and" lists are judged as a whole.
+- "Such as" lists are examples, not requirements.
+- Problem-solving / analytical skills: indirect evidence -> partial.
+- Communication shown through documentation, videos, stakeholder work -> met.
+- Self-directed learning: the ML Specialization counts -> met.
+- Docker without Kubernetes -> partial; CI/CD without cloud -> partial.
+- For a years range, min_years is the lower bound.
+- Before marking partial or missing, search the chunks for the keyword.
